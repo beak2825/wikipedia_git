@@ -1,9 +1,9 @@
-=== Wikipedia Revision #50 ===
+=== Wikipedia Revision #51 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351122365
-Timestamp: 2026-04-26T01:47:50Z
-Editor: Denniscabrams
-Comment: removed [[Category:April 2026 in the United States]]; added [[Category:April 2026 crimes in the United States]] using [[WP:HC|HotCat]]
+Revision ID: 1351122378
+Timestamp: 2026-04-26T01:47:56Z
+Editor: Cutlass
+Comment: 
 ======================================================================
 
 {{Short description|Alleged shooting in Washington, D.C., US}}
@@ -33,6 +33,7 @@ On April 25, 2026, alleged gunshots were heard at the annual [[White House Corre
 == See also ==
 
 * [[2026 in Washington, D.C.]]
+* [[Attempted assassination of Ronald Reagan]], which occurred at the same hotel
 * [[Security incidents involving Donald Trump]]
 
 == References ==
