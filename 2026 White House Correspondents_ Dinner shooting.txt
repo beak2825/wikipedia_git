@@ -1,9 +1,9 @@
-=== Wikipedia Revision #39 ===
+=== Wikipedia Revision #40 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351120460
-Timestamp: 2026-04-26T01:34:57Z
-Editor: Sebbog13
-Comment: Adding [[Wikipedia:Short description|short description]]: "Dinner in Washington, D.C., U.S."
+Revision ID: 1351120536
+Timestamp: 2026-04-26T01:35:41Z
+Editor: BlueShirtz
+Comment: /* External links */
 ======================================================================
 
 {{Short description|Dinner in Washington, D.C., U.S.}}
@@ -43,3 +43,4 @@ On April 25, 2026, alleged gunshots were heard at the annual [[White House Corre
 [[Category:2026 in Washington, D.C.|White House Correspondents' dinner]]
 [[Category:April 2026 in the United States|White House Correspondents' dinner]]
 [[Category:Second presidency of Donald Trump]]
+[[Category:Law enforcement in Washington, D.C.]]
