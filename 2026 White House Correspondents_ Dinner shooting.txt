@@ -1,9 +1,9 @@
-=== Wikipedia Revision #173 ===
+=== Wikipedia Revision #174 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351133232
-Timestamp: 2026-04-26T03:07:35Z
-Editor: ImVeryStupid
-Comment: /* Perpetrator */
+Revision ID: 1351133304
+Timestamp: 2026-04-26T03:08:15Z
+Editor: Staraction
+Comment: /* top */ Replacing image with non-suspect per [[WP:BLPCRIME]]; if my understanding is faulty please let me know
 ======================================================================
 
 {{Short description|Shooting in Washington, D.C.}}
@@ -13,8 +13,8 @@ Comment: /* Perpetrator */
 {{Use mdy dates|date=April 2026}}
 {{Infobox civilian attack
 | title = 2026 White House Correspondents' Dinner shooting
-| image = File:April 2026 WH correspondents suspect 02.jpg
-| caption = The suspect after being detained
+| image = File:Hilton Washington - view from T Street.JPG
+| caption = The White House Correspondents' Dinner was held at the [[Washington Hilton]] hotel
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
 | time = 8:40 p.m.
