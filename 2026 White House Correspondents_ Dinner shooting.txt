@@ -1,9 +1,9 @@
-=== Wikipedia Revision #52 ===
+=== Wikipedia Revision #53 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351122390
-Timestamp: 2026-04-26T01:48:01Z
-Editor: Nightmares26
-Comment: added 0 deaths and 0 injuries, as reported by associated press
+Revision ID: 1351122448
+Timestamp: 2026-04-26T01:48:20Z
+Editor: Denniscabrams
+Comment: removed [[Category:Law enforcement in Washington, D.C.]]; added [[Category:Crimes in Washington, D.C.]] using [[WP:HC|HotCat]]
 ======================================================================
 
 {{Short description|Alleged shooting in Washington, D.C., US}}
@@ -46,4 +46,4 @@ On April 25, 2026, alleged gunshots were heard at the annual [[White House Corre
 [[Category:2026 in Washington, D.C.|White House Correspondents' dinner]]
 [[Category:April 2026 crimes in the United States|White House Correspondents' dinner]]
 [[Category:Second presidency of Donald Trump]]
-[[Category:Law enforcement in Washington, D.C.]]
+[[Category:Crimes in Washington, D.C.]]
