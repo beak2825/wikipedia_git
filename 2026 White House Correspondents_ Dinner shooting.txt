@@ -1,8 +1,8 @@
-=== Wikipedia Revision #82 ===
+=== Wikipedia Revision #83 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351124549
+Revision ID: 1351124551
 Timestamp: 2026-04-26T02:02:31Z
-Editor: ImVeryStupid
+Editor: Qoiuoiuoiu
 Comment: 
 ======================================================================
 
@@ -34,7 +34,7 @@ On April 25, 2026, gunshots were fired at the annual [[White House Correspondent
 
 Reportedly the shooting occurred in the "main magnetometer screening area", which is located outside the main ballroom.<ref>{{Cite news |last=null |date=2026-04-26 |title=Live Updates: Trump Evacuated and Suspect Detained After Shots Reported at Correspondents Dinner |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=2026-04-26 |work=The New York Times |language=en-US |issn=0362-4331}}</ref>
 
-Trump left the hotel for the White House at 9:45{{nbsp}}PM Eastern time.<ref name="nyt-live-sus-detained">{{cite news |title=Suspect Detained After Gunfire at Dinner Attended by Trump |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=26 April 2026 |work=[[The New York Times]]|date=April 25, 2026}}</ref>
+Trump left the hotel for the White House at 9:45{{nbsp}}PM Eastern time.<ref name="nyt-live-sus-detained">{{cite news |title=Suspect Detained After Gunfire at Dinner Attended by Trump |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=26 April 2026 |work=[[The New York Times]]|date=April 25, 2026}}</ref> He announced he would hold a press conference at the White House Briefing Room.<ref>{{Cite web |last=Breuninger |first=Kevin |date=2026-04-26 |title=Trump to hold press conference after shooting at White House Correspondents' Dinner |url=https://www.cnbc.com/2026/04/25/trump-gunshots-white-house-correspondents-dinner.html |access-date=2026-04-26 |website=CNBC |language=en}}</ref>
 
 == See also ==
 {{portal|Washington, D.C.}}
