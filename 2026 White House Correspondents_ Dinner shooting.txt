@@ -1,9 +1,9 @@
-=== Wikipedia Revision #191 ===
+=== Wikipedia Revision #192 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351134557
-Timestamp: 2026-04-26T03:21:01Z
-Editor: MagicatthemovieS
-Comment: /* External links */[[Category:Articles containing video clips]]
+Revision ID: 1351134625
+Timestamp: 2026-04-26T03:21:42Z
+Editor: Einsof
+Comment: /* Background */
 ======================================================================
 
 {{Short description|Shooting in Washington, D.C.}}
@@ -38,6 +38,8 @@ The suspect, Cole Tomas Allen, a 31-year-old man from [[Torrance, California]], 
 The [[White House Correspondents' Association]] (WHCA) holds an annual dinner in Washington, D.C., traditionally attended by the sitting president, members of the press, and other dignitaries. The 2026 dinner, held at the [[Washington Hilton]], was notable as the first such event attended by Trump during his presidency; he had declined to attend during his first term.<ref>{{cite news |last1=McCreesh |first1=Shawn |title=Trump to Dine With Reporters He's Been Roasting All Week |url=https://www.nytimes.com/2026/04/25/us/politics/trump-white-house-correspondents-dinner.html |access-date=April 25, 2026 |work=[[The New York Times]] |date=April 25, 2026}}</ref> The 2026 dinner featured mentalist [[Oz Pearlman]] as the celebrity performer. The event attracted approximately 2,600 attendees, including senior administration officials such as Vice President Vance, FBI Director [[Kash Patel]], Health and Human Services Secretary [[Robert F. Kennedy Jr.]], Secretary of State [[Marco Rubio]], and EPA Administrator [[Lee Zeldin]].<ref name=":1">{{cite web |title=Trump rushed off stage after shots fired at White House Correspondents' Dinner |url=https://www.cnn.com/2026/04/25/politics/live-news/trump-white-house-correspondents-dinner |website=[[CNN]] |access-date=April 26, 2026}}</ref>
 
 Security at the event was described by former FBI Deputy Director [[Andrew McCabe]] as "almost on the level of a national security event," given the concentration of senior government officials in one location. He noted that a likely "massive coordination" between the Secret Service and partner agencies had been organized in advance.<ref name=":1" />
+
+The [[Associated Press]] noted Trump's contentious relationship with journalists; five hundred journalists had signed a petition urging the WHCA to oppose Trump's "efforts to trample freedom of the press". For her part, WHCA president [[Weijia Jiang]] said, "I don't think people realize [[Access journalism|how closely we are working with the White House]]". Among the protesters outside the event, one held a sign saying, "Journalism is dead."<ref>https://apnews.com/article/white-house-correspondents-dinner-trump-first-amendment-a0a2446832e8596e66c6fccb8426c8aa</ref>
 
 ==Incident==
 [[File:April 2026 White House 2026 White House Correspondents' Dinner shooting suspect entering hotel.webm|thumb|The suspect entering the hotel and running in the halls]]
