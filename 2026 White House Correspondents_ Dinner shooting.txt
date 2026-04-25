@@ -1,8 +1,8 @@
-=== Wikipedia Revision #27 ===
+=== Wikipedia Revision #28 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351119461
-Timestamp: 2026-04-26T01:29:22Z
-Editor: Jeffrey34555
+Revision ID: 1351119480
+Timestamp: 2026-04-26T01:29:29Z
+Editor: Farcazo
 Comment: 
 ======================================================================
 
@@ -10,7 +10,7 @@ Comment:
 {{Use mdy dates|date=April 2026}}
 {{Infobox civilian attack
 | image = Hilton Washington - view from T Street.JPG
-| partof        = [[Security incidents involving Donald Trump]]
+| partof = [[Security incidents involving Donald Trump]]
 | caption = The White House Correspondents' dinner was held at the [[Washington Hilton]] hotel
 | date = {{start date and age|2026|4|25}}
 | time = 5:40{{nbsp}}p.m.{{nbsp}}
@@ -18,7 +18,7 @@ Comment:
 | weapon = 
 | location = [[Washington Hilton]]<br />[[Washington, D.C.]], US
 | coordinates = 
-| target = 
+| target = [[Donald Trump]]
 | fatalities = 
 | accused = 
 | type = 
