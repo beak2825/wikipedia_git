@@ -1,7 +1,7 @@
-=== Wikipedia Revision #104 ===
+=== Wikipedia Revision #105 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351125993
-Timestamp: 2026-04-26T02:11:05Z
+Revision ID: 1351126065
+Timestamp: 2026-04-26T02:11:43Z
 Editor: AML KING
 Comment: 
 ======================================================================
@@ -57,7 +57,7 @@ Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the 
 
 ===Responses===
 ====Donald Trump====
-Shortly after the incident, Trump posted on [[Truth Social]], stating: "Quite an evening in D.C. Secret Service and Law Enforcement did a fantastic job. They acted quickly and bravely. The shooter has been apprehended, and I have recommended that we 'LET THE SHOW GO ON' but will entirely be guided by Law Enforcement."<ref>{{cite web |title=Trump Rushed Off Stage After Shots Fired at White House Correspondents Dinner |url=https://time.com/article/2026/04/25/trump-rushed-off-stage-after-shots-fired-at-white-house-correspondents-dinner/ |website=[[Time (magazine)|Time]] |access-date=April 26, 2026}}</ref> In a subsequent post, Trump wrote that law enforcement had requested all attendees leave and confirmed that the first lady, vice president, and all Cabinet members were "in perfect condition." He also stated the event would be rescheduled within 30 days and announced he would hold a press conference from the White House Briefing Room.<ref>{{cite web |title=White House Correspondents' Dinner: Shots fired; Trump, Melania rushed out |url=https://www.foxnews.com/live-news/trump-attends-white-house-correspondents-dinner-for-first-time-as-president |website=[[Fox News]] |access-date=April 26, 2026}}</ref><ref>{{cite web |title=Trump to hold press conference after shooting at White House Correspondents' Dinner |url=https://www.cnbc.com/2026/04/25/trump-gunshots-white-house-correspondents-dinner.html |website=[[CNBC]] |access-date=April 26, 2026}}</ref>
+Shortly after the incident, Trump posted on [[Truth Social]], stating: "Quite an evening in D.C. Secret Service and Law Enforcement did a fantastic job. They acted quickly and bravely. The shooter has been apprehended, and I have recommended that we 'LET THE SHOW GO ON' but will entirely be guided by Law Enforcement."<ref>{{cite web |title=Trump Rushed Off Stage After Shots Fired at White House Correspondents Dinner |url=https://time.com/article/2026/04/25/trump-rushed-off-stage-after-shots-fired-at-white-house-correspondents-dinner/ |website=[[Time (magazine)|Time]] |access-date=April 26, 2026}}</ref> In a subsequent post, Trump wrote that law enforcement had requested all attendees leave and confirmed that the first lady, vice president, and all Cabinet members were "in perfect condition." He also stated the event would be rescheduled within 30 days and announced he would hold a press conference from the White House Briefing Room.<ref name=":0" /><ref>{{cite web |title=Trump to hold press conference after shooting at White House Correspondents' Dinner |url=https://www.cnbc.com/2026/04/25/trump-gunshots-white-house-correspondents-dinner.html |website=[[CNBC]] |access-date=April 26, 2026}}</ref>
 
 ====U.S. Secret Service====
 The U.S. Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' Dinner. The president and first lady are safe along [with] all protectees."<ref>{{cite web |title=Trump rushed from White House Correspondents' Dinner after shooting incident |url=https://www.npr.org/2026/04/25/nx-s1-5799544/trump-white-house-correspondents-dinner |website=[[NPR]] |access-date=April 26, 2026}}</ref>
