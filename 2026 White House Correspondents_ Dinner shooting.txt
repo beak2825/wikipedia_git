@@ -1,13 +1,13 @@
-=== Wikipedia Revision #4 ===
+=== Wikipedia Revision #5 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351115160
-Timestamp: 2026-04-26T00:57:47Z
-Editor: Another Believer
-Comment: +
+Revision ID: 1351116675
+Timestamp: 2026-04-26T01:08:16Z
+Editor: DaHedgehogWitDaHeadphones
+Comment: 
 ======================================================================
 
 {{Current event}}
-Shots were fired at the [[White House Correspondents' Association|White House Correspondents' dinner]] in April 2026.<ref>{{Cite web |last=Patten |first=Dominic |date=2026-04-26 |title=Shots Fired At White House Correspondents Dinner, Trump Evacuated, Guests On The Floor |url=https://deadline.com/2026/04/trump-shots-fired-white-house-correspondents-dinner-1236872282/ |access-date=2026-04-26 |website=Deadline |language=en-US}}</ref> U.S. President [[Donald Trump]] was evacuated.<ref>{{Cite web |date=2026-04-25 |title=Trump evacuated from White House Correspondents’ Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |access-date=2026-04-26 |website=POLITICO |language=en}}</ref>
+Shots were fired at the [[White House Correspondents' Association|White House Correspondents' dinner]] in April 2026.<ref>{{Cite web |last=Patten |first=Dominic |date=2026-04-26 |title=Shots Fired At White House Correspondents Dinner, Trump Evacuated, Guests On The Floor |url=https://deadline.com/2026/04/trump-shots-fired-white-house-correspondents-dinner-1236872282/ |access-date=2026-04-26 |website=Deadline |language=en-US}}</ref> U.S. President [[Donald Trump]] was evacuated, but most guests stayed in the room. An announcement has been made saying the program will continue, despite the shooting threat.<ref>{{Cite web |date=2026-04-25 |title=Trump evacuated from White House Correspondents’ Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |access-date=2026-04-26 |website=POLITICO |language=en}}</ref>
 
 == References ==
 {{Reflist}}
