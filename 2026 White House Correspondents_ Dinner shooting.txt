@@ -1,9 +1,9 @@
-=== Wikipedia Revision #2 ===
+=== Wikipedia Revision #3 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351114790
-Timestamp: 2026-04-26T00:55:06Z
+Revision ID: 1351114959
+Timestamp: 2026-04-26T00:56:19Z
 Editor: Another Believer
-Comment: +
+Comment: added [[Category:2026 in Washington, D.C.]] using [[WP:HC|HotCat]]
 ======================================================================
 
 {{Current event}}
@@ -13,3 +13,4 @@ Shots were fired at the [[White House Correspondents' Association|White House Co
 {{Reflist}}
 
 [[Category:April 2026 in the United States]]
+[[Category:2026 in Washington, D.C.]]
