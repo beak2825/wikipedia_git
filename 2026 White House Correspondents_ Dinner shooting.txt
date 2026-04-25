@@ -1,12 +1,12 @@
-=== Wikipedia Revision #46 ===
+=== Wikipedia Revision #47 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351121818
-Timestamp: 2026-04-26T01:44:42Z
-Editor: Farcazo
-Comment: 
+Revision ID: 1351122127
+Timestamp: 2026-04-26T01:46:16Z
+Editor: Organhaver
+Comment: Changing [[Wikipedia:Short description|short description]] from "Dinner in Washington, D.C., US" to "Shooting in Washington, D.C., US"
 ======================================================================
 
-{{Short description|Dinner in Washington, D.C., US}}
+{{Short description|Shooting in Washington, D.C., US}}
 {{pp-extended|small=yes}}
 {{Current event}}
 {{Use mdy dates|date=April 2026}}
