@@ -1,9 +1,9 @@
-=== Wikipedia Revision #121 ===
+=== Wikipedia Revision #122 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351127607
-Timestamp: 2026-04-26T02:22:32Z
-Editor: Raskuly
-Comment: /* Perpetrator */ Renamed section to Suspect, can be changed back to Perpetrator in the event of the confirmed death of a shooter or if they are convicted
+Revision ID: 1351127653
+Timestamp: 2026-04-26T02:22:46Z
+Editor: Pondering my orb
+Comment: Too much detail
 ======================================================================
 
 {{Short description|2026 shooting incident in Washington, D.C.}}
@@ -23,7 +23,7 @@ Comment: /* Perpetrator */ Renamed section to Suspect, can be changed back to Pe
 | coordinates = {{coord|38|53|52|N|77|03|18|W|display=inline,title}}
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
 | fatalities = 0
-| injuries = 1 (officer struck in bullet-resistant vest)
+| injuries = 1 (Secret Service agent)
 | accused = <!-- Do NOT add a name until there is a conviction -->
 | perpetrator = <!-- Do NOT add a name until there is a conviction -->
 | type = Shooting
