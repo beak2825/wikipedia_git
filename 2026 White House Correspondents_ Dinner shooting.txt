@@ -1,9 +1,9 @@
-=== Wikipedia Revision #140 ===
+=== Wikipedia Revision #141 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351129986
-Timestamp: 2026-04-26T02:38:41Z
-Editor: Einsof
-Comment: /* Evacuation */
+Revision ID: 1351130093
+Timestamp: 2026-04-26T02:39:18Z
+Editor: Qoiuoiuoiu
+Comment: /* Donald Trump */
 ======================================================================
 
 {{Short description|Shooting incident in Washington, D.C.}}
@@ -58,6 +58,8 @@ Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the 
 ===Responses===
 ====Donald Trump====
 Shortly after the incident, Trump posted on [[Truth Social]], stating: "Quite an evening in D.C. Secret Service and Law Enforcement did a fantastic job. They acted quickly and bravely. The shooter has been apprehended, and I have recommended that we 'LET THE SHOW GO ON' but will entirely be guided by Law Enforcement."<ref>{{cite web |title=Trump Rushed Off Stage After Shots Fired at White House Correspondents Dinner |url=https://time.com/article/2026/04/25/trump-rushed-off-stage-after-shots-fired-at-white-house-correspondents-dinner/ |website=[[Time (magazine)|Time]] |access-date=April 26, 2026}}</ref> In a subsequent post, Trump wrote that law enforcement had requested all attendees leave and confirmed that the first lady, vice president, and all Cabinet members were "in perfect condition." He also stated the event would be rescheduled within 30 days and announced he would hold a press conference from the White House Briefing Room.<ref name=":0" /><ref>{{cite web |title=Trump to hold press conference after shooting at White House Correspondents' Dinner |url=https://www.cnbc.com/2026/04/25/trump-gunshots-white-house-correspondents-dinner.html |website=[[CNBC]] |access-date=April 26, 2026}}</ref>
+
+Trump later said the venue "was not a particularly secure building" and used it as support for the existence of the White House Ballroom.<ref>{{Cite news |last=null |date=2026-04-26 |title=Live Updates: Trump Speaks After Gunfire Near Correspondents’ Dinner |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=2026-04-26 |work=The New York Times |language=en-US |issn=0362-4331}}</ref>
 
 ====US Secret Service====
 The US Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' Dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
