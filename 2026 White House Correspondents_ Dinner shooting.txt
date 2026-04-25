@@ -1,9 +1,9 @@
-=== Wikipedia Revision #88 ===
+=== Wikipedia Revision #89 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351124882
-Timestamp: 2026-04-26T02:04:34Z
-Editor: Another Believer
-Comment: +
+Revision ID: 1351124966
+Timestamp: 2026-04-26T02:05:07Z
+Editor: ImVeryStupid
+Comment: 
 ======================================================================
 
 {{Short description|2026 shooting incident at the Washington Hilton during the White House Correspondents' Dinner}}
@@ -72,7 +72,6 @@ The U.S. Secret Service issued an official statement confirming the investigatio
 
 ==References==
 {{Reflist}}
-{{Killings by law enforcement in the United States in the 2020s}}
 
 ==External links==
 * [https://www.c-span.org/event/public-affairs-event/white-house-correspondents-dinner/442315 White House Correspondents' Dinner, April 25, 2026], [[C-SPAN]]
