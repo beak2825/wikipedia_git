@@ -1,9 +1,9 @@
-=== Wikipedia Revision #24 ===
+=== Wikipedia Revision #25 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351119185
-Timestamp: 2026-04-26T01:27:50Z
+Revision ID: 1351119283
+Timestamp: 2026-04-26T01:28:28Z
 Editor: ~2026-25424-21
-Comment: Another Believer stick to the drag race articles please and leave this to us professionals, with respect
+Comment: 
 ======================================================================
 
 {{Current event}}
@@ -16,7 +16,7 @@ Comment: Another Believer stick to the drag race articles please and leave this 
 | timezone = 
 | weapon = 
 | location = [[Washington Hilton]]<br />[[Washington, D.C.]], US
-| coordinates = {{coord|38|91|63|N|77|04|52|W|type:landmark_region:US-DC|format=dms|display=inline,title}}
+| coordinates = 
 | target = 
 | fatalities = 
 | accused = 
