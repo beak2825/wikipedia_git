@@ -1,9 +1,9 @@
-=== Wikipedia Revision #138 ===
+=== Wikipedia Revision #139 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351129575
-Timestamp: 2026-04-26T02:35:42Z
-Editor: ImVeryStupid
-Comment: 
+Revision ID: 1351129981
+Timestamp: 2026-04-26T02:38:40Z
+Editor: AML KING
+Comment: Fixed BBC citation
 ======================================================================
 
 {{Short description|Shooting incident in Washington, D.C.}}
@@ -63,7 +63,7 @@ Shortly after the incident, Trump posted on [[Truth Social]], stating: "Quite an
 The US Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' Dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
 
 ==== Journalists ====
-Reporters packed the [[White House Briefing Room]], many still wearing their [[black tie]] apparel from the dinner.<ref>https://www.bbc.com/news/live/c1je28p42ret?post=asset%3A865a185c-d0dc-4042-897a-c3faaf293c6a#post</ref>
+Reporters packed the [[White House Briefing Room]], many still wearing their [[black tie]] apparel from the dinner.<ref>{{Cite web |last=Wilson |first=Caitlin |last2=Graham |first2=Chris |date=April 26, 2026 |editor-last=Wilson |editor-first=Caitlin |editor2-last=Graham |editor2-first=Chris |title=Trump says 'shooter apprehended' after president rushed from White House Correspondents' Dinner |url=https://www.bbc.com/news/live/c1je28p42ret |access-date=April 26, 2026 |website=[[BBC News]] |language=en-GB}}</ref>
 
 ==See also==
 {{portal|Washington, D.C.}}
