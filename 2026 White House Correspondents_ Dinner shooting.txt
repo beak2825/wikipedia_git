@@ -1,13 +1,15 @@
-=== Wikipedia Revision #7 ===
+=== Wikipedia Revision #8 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351116808
-Timestamp: 2026-04-26T01:09:16Z
-Editor: Another Believer
-Comment: +
+Revision ID: 1351117260
+Timestamp: 2026-04-26T01:12:48Z
+Editor: 5225C
+Comment: Update
 ======================================================================
 
 {{Current event}}
-Shots were fired at the [[White House Correspondents' Association|White House Correspondents' dinner]] in April 2026.<ref>{{Cite web |last=Patten |first=Dominic |date=2026-04-26 |title=Shots Fired At White House Correspondents Dinner, Trump Evacuated, Guests On The Floor |url=https://deadline.com/2026/04/trump-shots-fired-white-house-correspondents-dinner-1236872282/ |access-date=2026-04-26 |website=Deadline |language=en-US}}</ref> U.S. President [[Donald Trump]] and Vice President [[JD Vance]] were evacuated, but most guests stayed in the room. An announcement has been made saying the program will continue, despite the shooting threat.<ref>{{Cite web |date=2026-04-25 |title=Trump evacuated from White House Correspondents’ Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |access-date=2026-04-26 |website=POLITICO |language=en}}</ref>
+{{Use mdy dates|date=April 2026}}
+
+Shots were fired at the [[White House Correspondents' Association|White House Correspondents' dinner]] in April 2026.<ref>{{Cite web |last=Patten |first=Dominic |date=2026-04-26 |title=Shots Fired At White House Correspondents Dinner, Trump Evacuated, Guests On The Floor |url=https://deadline.com/2026/04/trump-shots-fired-white-house-correspondents-dinner-1236872282/ |access-date=2026-04-26 |website=Deadline |language=en-US}}</ref> U.S. President [[Donald Trump]] and Vice President [[JD Vance]] were evacuated, but most guests stayed in the room. An announcement has been made saying the program will continue, despite the shooting threat.<ref>{{Cite web |date=2026-04-25 |title=Trump evacuated from White House Correspondents’ Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |access-date=2026-04-26 |website=POLITICO |language=en}}</ref> CNN reported that the shooter was in custody.<ref>{{Cite web |last=Iyer |first=Kaanita |date=2026-04-26 |title=Trump rushed off stage after possible shots fired at White House Correspondents’ Dinner {{!}} CNN Politics |url=https://www.cnn.com/2026/04/25/politics/trump-rushed-white-house-correspondents-dinner |access-date=2026-04-26 |website=CNN |language=en}}</ref>
 
 == See also ==
 
