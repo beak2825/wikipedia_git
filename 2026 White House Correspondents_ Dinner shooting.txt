@@ -1,8 +1,8 @@
-=== Wikipedia Revision #37 ===
+=== Wikipedia Revision #38 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351120210
-Timestamp: 2026-04-26T01:33:38Z
-Editor: BlueShirtz
+Revision ID: 1351120347
+Timestamp: 2026-04-26T01:34:21Z
+Editor: Farcazo
 Comment: 
 ======================================================================
 
@@ -18,7 +18,7 @@ Comment:
 | timezone = EST
 | weapon = 
 | location = [[Washington Hilton]]<br />[[Washington, D.C.]], U.S.
-| coordinates = 
+| coordinates = {{coord|38|53|52|N|77|03|18|W|display=inline, title}}
 | target = 
 | fatalities = 
 | accused = 
