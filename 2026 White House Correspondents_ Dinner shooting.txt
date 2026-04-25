@@ -1,9 +1,9 @@
-=== Wikipedia Revision #51 ===
+=== Wikipedia Revision #52 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351122378
-Timestamp: 2026-04-26T01:47:56Z
-Editor: Cutlass
-Comment: 
+Revision ID: 1351122390
+Timestamp: 2026-04-26T01:48:01Z
+Editor: Nightmares26
+Comment: added 0 deaths and 0 injuries, as reported by associated press
 ======================================================================
 
 {{Short description|Alleged shooting in Washington, D.C., US}}
@@ -21,7 +21,8 @@ Comment:
 | location = [[Washington Hilton]]<br />[[Washington, D.C.]], US
 | coordinates = {{coord|38|53|52|N|77|03|18|W|display=inline, title}}
 | target = 
-| fatalities = 
+| fatalities = 0
+| injuries = 0
 | accused = 
 | type = 
 | charges = 
