@@ -1,9 +1,9 @@
-=== Wikipedia Revision #174 ===
+=== Wikipedia Revision #175 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351133304
-Timestamp: 2026-04-26T03:08:15Z
-Editor: Staraction
-Comment: /* top */ Replacing image with non-suspect per [[WP:BLPCRIME]]; if my understanding is faulty please let me know
+Revision ID: 1351133448
+Timestamp: 2026-04-26T03:09:20Z
+Editor: Star Mississippi
+Comment: Unlinking circular redirects: [[Wikipedia:Articles for deletion/2026 White House Correspondents' Dinner]] closed as redirect ([[WP:XFDC#4.0.16|XFDcloser]])
 ======================================================================
 
 {{Short description|Shooting in Washington, D.C.}}
@@ -29,7 +29,7 @@ Comment: /* top */ Replacing image with non-suspect per [[WP:BLPCRIME]]; if my u
 | type = Shooting
 }}
 
-On the evening of April 25, 2026, gunshots were fired near the main security screening area of the annual [[White House Correspondents' Dinner]] at the [[Washington Hilton]] hotel in [[Washington, D.C.]] President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|US Secret Service]]. This was [[2026 White House Correspondents' Dinner|the first White House Correspondents' Dinner Trump attended as a sitting president]].
+On the evening of April 25, 2026, gunshots were fired near the main security screening area of the annual [[White House Correspondents' Dinner]] at the [[Washington Hilton]] hotel in [[Washington, D.C.]] President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|US Secret Service]]. This was the first White House Correspondents' Dinner Trump attended as a sitting president.
 
 The suspect, a 31-year-old man from [[Torrance, California]], was taken into custody. One law enforcement officer was struck in a bullet-resistant vest and is expected to recover. No other injuries were reported.
 
