@@ -1,9 +1,9 @@
-=== Wikipedia Revision #233 ===
+=== Wikipedia Revision #234 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351137567
-Timestamp: 2026-04-26T03:50:19Z
+Revision ID: 1351137824
+Timestamp: 2026-04-26T03:52:39Z
 Editor: Family27390
-Comment: 
+Comment: added [[Category:Attacks on hotels in the United States]] using [[WP:HC|HotCat]]
 ======================================================================
 
 {{Short description|Shooting in Washington, D.C.}}
@@ -98,3 +98,4 @@ The US Secret Service issued an official statement confirming the investigation 
 [[Category:Attacks in Washington, D.C.]]
 [[Category:Non-fatal shootings]]
 [[Category:Second presidency of Donald Trump]]
+[[Category:Attacks on hotels in the United States]]
