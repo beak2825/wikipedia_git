@@ -1,9 +1,9 @@
-=== Wikipedia Revision #218 ===
+=== Wikipedia Revision #219 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351135758
-Timestamp: 2026-04-26T03:33:11Z
-Editor: AnthonyTheGuy
-Comment: Weapons
+Revision ID: 1351135824
+Timestamp: 2026-04-26T03:33:56Z
+Editor: Qoiuoiuoiu
+Comment: /* Suspect */
 ======================================================================
 
 {{Short description|Shooting in Washington, D.C.}}
@@ -64,7 +64,7 @@ The suspect, a 31-year-old [[Torrance, California]], tutoring teacher, <!-- Plea
 
 U.S. Attorney [[Jeanine Pirro]] stated that he will be preliminarily charged with "using a firearm during a crime of violence, and assault on a federal officer using a dangerous weapon".<ref>{{Cite news |last=null |date=2026-04-26 |title=Live Updates: Trump Unharmed and Gunman Detained After Shots Fired Near Correspondents Dinner |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=2026-04-26 |work=The New York Times |language=en-US |issn=0362-4331}}</ref><ref>{{Cite web |last=Yee |first=Curtis |title=Live updates: Trump unharmed after shooting incident outside the White House correspondents’ dinner |url=https://apnews.com/live/trump-shooting-correspondents-dinner |access-date=2026-04-26 |website=AP News |language=en}}</ref>
 
-Interim Washington, D.C., police chief Jeffery Carroll said the suspect was taken to the hospital despite not being hit by gunfire and that investigators believe he was staying at the hotel as an explanation of how he was able to enter.<ref>{{Cite web |last=Yee|first=Curtis|title=Live updates: Trump unharmed after shooting incident outside the White House correspondents’ dinner|url=https://apnews.com/live/trump-shooting-correspondents-dinner|access-date=2026-04-26|website=AP News|language=en}}</ref>
+Interim Washington, D.C., police chief Jeffery Carroll said the suspect was taken to the hospital despite not being hit by gunfire and that investigators believe he was staying at the hotel as a guest as an explanation of how he was able to enter.<ref>{{Cite web |last=Yee|first=Curtis|title=Live updates: Trump unharmed after shooting incident outside the White House correspondents’ dinner|url=https://apnews.com/live/trump-shooting-correspondents-dinner|access-date=2026-04-26|website=AP News|language=en}}</ref>
 
 ==Aftermath==
 Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the ballroom from the stage, announcing that the program would continue momentarily.<ref>{{cite web |date=April 25, 2026 |title=Trump evacuated from White House Correspondents' Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |website=[[Politico]] |access-date=April 26, 2026}}</ref> However, by approximately 9:20&nbsp;p.m. EDT, security personnel began clearing out the ballroom, effectively canceling the event for the evening. Jiang later announced from the stage that Trump planned to give a briefing from the White House and that the dinner would be rescheduled within 30 days.<ref name=":2" />
