@@ -1,9 +1,9 @@
-=== Wikipedia Revision #135 ===
+=== Wikipedia Revision #136 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351129005
-Timestamp: 2026-04-26T02:31:04Z
-Editor: AML KING
-Comment: 
+Revision ID: 1351129438
+Timestamp: 2026-04-26T02:34:31Z
+Editor: Einsof
+Comment: /* Aftermath */
 ======================================================================
 
 {{Short description|Shooting incident in Washington, D.C.}}
@@ -61,6 +61,9 @@ Shortly after the incident, Trump posted on [[Truth Social]], stating: "Quite an
 
 ====US Secret Service====
 The US Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' Dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
+
+==== Journalists ====
+Reporters packed the [[White House Briefing Room]], many still wearing their [[black tie]] apparel from the dinner.<ref>https://www.bbc.com/news/live/c1je28p42ret?post=asset%3A865a185c-d0dc-4042-897a-c3faaf293c6a#post</ref>
 
 ==See also==
 {{portal|Washington, D.C.}}
