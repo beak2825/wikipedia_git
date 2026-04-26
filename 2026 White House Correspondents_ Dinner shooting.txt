@@ -1,9 +1,11 @@
-=== Wikipedia Revision #590 ===
+=== Wikipedia Revision #591 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351297642
-Timestamp: 2026-04-27T03:36:30Z
-Editor: AnomieBOT
-Comment: Dating maintenance tags: {{What?}}
+Revision ID: 1351298637
+Timestamp: 2026-04-27T03:45:35Z
+Editor: Ad Orientem
+Comment: Changed protection settings for "[[2026 White House Correspondents' Dinner shooting]]": [[WP:30/500|Arbitration enforcement]] per... [[WP:CT/AP]]
+
+Re-protecting the page. No idea how the protections were removed but I am getting nasty notes from the bot. Also restricting future page moves to sysops to prevent anymore disruption. ([Edit=Require extended confirmed access] (indefinite) [Move=Require administrator access] (indefinite))
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
