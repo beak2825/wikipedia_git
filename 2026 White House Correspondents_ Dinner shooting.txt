@@ -1,9 +1,9 @@
-=== Wikipedia Revision #369 ===
+=== Wikipedia Revision #370 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351184877
-Timestamp: 2026-04-26T13:24:31Z
+Revision ID: 1351185069
+Timestamp: 2026-04-26T13:26:08Z
 Editor: Another Believer
-Comment: Washington, D.C., per parent article
+Comment: +
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -87,7 +87,7 @@ The U.S. Secret Service issued an official statement confirming the investigatio
 Writing in ''[[El País]]'', Iker Seisdedos assessed the shooting as a third attempt on Trump's life (after the 2024 assassination attempts [[Attempted assassination of Donald Trump in Pennsylvania|in Pennsylvania]] and [[Attempted assassination of Donald Trump in Florida|in Florida]]) and took it as "another sign of the increasingly tense atmosphere in the United States", framed against a backdrop of far-right [[American militia movement|armed militias]] and a sequence of attacks or plots against other politically freighted figures, including [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], [[Charlie Kirk]], and [[January 6 attack|both houses of Congress writ large]].<ref name=SeisdedosPaís /> [[Luke Broadwater]], White House correspondent for the ''[[The New York Times|New York Times]]'', saw many of the same elements involved.<ref>{{cite news|last=Broadwater|first=Luke|url=https://www.nytimes.com/2026/04/26/us/politics/trump-gunman-security-violence.html|title=Again, a Gunman Got Perilously Close to Trump|work=New York Times|date=2026-04-26}}</ref>
 
 ==See also==
-{{portal|Washington, DC}}
+{{portal|Washington, D.C.}}
 * [[2026 in Washington, D.C.]]
 * [[Attack on Paul Pelosi]]
 * [[Attempted assassination of Ronald Reagan]], which occurred at the same hotel
