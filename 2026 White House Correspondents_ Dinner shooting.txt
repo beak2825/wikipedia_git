@@ -1,9 +1,9 @@
-=== Wikipedia Revision #440 ===
+=== Wikipedia Revision #441 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351217146
-Timestamp: 2026-04-26T17:42:11Z
-Editor: Jonas1015119
-Comment: /* Evacuation */ chanter identified as Scavino
+Revision ID: 1351217388
+Timestamp: 2026-04-26T17:43:50Z
+Editor: Rich Farmbrough
+Comment: 
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -20,7 +20,7 @@ Comment: /* Evacuation */ chanter identified as Scavino
 | date = {{start date|2026|4|25}}
 | time = 8:36 p.m.<ref name="nbcnews">{{cite web |title=What we know about the White House Correspondents' dinner shooting |url=https://www.nbcnews.com/politics/politics-news/what-we-know-white-house-correspondents-dinner-shooting-rcna342143 |website=[[NBC News]] |date=April 26, 2026 |access-date=April 26, 2026}}</ref>
 | timezone = [[Eastern Daylight Time|EDT]]; [[UTC−04:00]]
-| location = [[Washington Hilton]]<br />[[Washington, D.C.]], U.S.
+| location = [[Washington Hilton]]<br />[[Washington, D.C.]], US
 | coordinates = {{coord|38|54|59|N|77|02|43|W|type:event_region:US-DC|display=inline,title}}
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
 | weapons = * [[12-gauge]] [[Mossberg Maverick 88]] [[pump-action shotgun]]
