@@ -1,9 +1,9 @@
-=== Wikipedia Revision #526 ===
+=== Wikipedia Revision #527 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351255828
-Timestamp: 2026-04-26T22:23:17Z
-Editor: A.Classical-Futurist
-Comment: /* Suspect */ Added line about Allen being a teacher.
+Revision ID: 1351255950
+Timestamp: 2026-04-26T22:24:33Z
+Editor: Einsof
+Comment: /* Suspect */ [[WP:NYPOST]]
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -84,7 +84,7 @@ Family members who were interviewed by investigators said that Allen "made radic
 
 A manifesto purported to be the suspect's read, in part:<ref name=BraunGuardian>{{cite news|last=Braun|first=Sam|work=Guardian|date=2026-04-26|title=Anti-Trump sentiment being examined as motive for White House press dinner shooting|url=https://www.theguardian.com/us-news/2026/apr/26/white-house-press-dinner-shooting-motive}}</ref>
 {{blockquote|I am a citizen of the United States of America. What my representatives do reflects on me. And I am no longer willing to permit a pedophile, rapist, and traitor to coat my hands with his crimes. [...] Turning the other cheek when *someone else* is oppressed is not Christian behavior; it is complicity in the oppressor’s crimes.}}
-A written [[manifesto]] left by Allen at the hotel room stated he was trying to target officials in the [[Second cabinet of Donald Trump|Trump administration]].<ref name="CBS" /> The manifesto presented his motive as stopping perceived corruption and harm and justified the use of violence as necessary, framing his actions as part of a broader ideological struggle in tension with his own (self-identified) Christian beliefs.<ref>{{Cite web |date=2026-04-26 |title=Exclusive {{!}} WHCD gunman Cole Allen sent anti-Trump manifesto to family just before opening |url=https://nypost.com/2026/04/26/us-news/whcd-gunman-cole-allen-sent-anti-trump-manifesto-to-family-just-before-opening/ |access-date=2026-04-26 |language=en-US}}</ref> The manifesto does not name Trump, but lists among its grievances the [[United States strikes on alleged drug traffickers during Operation Southern Spear|federal government's strikes]] on what it claimed were drug boats in the Pacific several months earlier.<ref name=BraunGuardian />
+A written [[manifesto]] left by Allen at the hotel room stated he was trying to target officials in the [[Second cabinet of Donald Trump|Trump administration]].<ref name="CBS" /> The manifesto does not name Trump, but lists among its grievances the [[United States strikes on alleged drug traffickers during Operation Southern Spear|federal government's strikes]] on what it claimed were drug boats in the Pacific several months earlier.<ref name=BraunGuardian />
 
 ==Aftermath==
 [[File:President Trump Delivers Remarks, Apr. 25, 2026.webm|thumb|start=19:16|thumbtime=19:53|President Trump addresses the press two hours after the shooting]]
