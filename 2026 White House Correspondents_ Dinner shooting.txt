@@ -1,9 +1,9 @@
-=== Wikipedia Revision #433 ===
+=== Wikipedia Revision #434 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351215129
-Timestamp: 2026-04-26T17:26:41Z
-Editor: AnthonyTheGuy
-Comment: Weapons aren't needed in two infoboxes
+Revision ID: 1351215496
+Timestamp: 2026-04-26T17:29:23Z
+Editor: BasicWriting
+Comment: Abbreviation.
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -20,7 +20,7 @@ Comment: Weapons aren't needed in two infoboxes
 | date = {{start date|2026|4|25}}
 | time = 8:36 p.m.<ref name="nbcnews">{{cite web |title=What we know about the White House Correspondents' dinner shooting |url=https://www.nbcnews.com/politics/politics-news/what-we-know-white-house-correspondents-dinner-shooting-rcna342143 |website=[[NBC News]] |date=April 26, 2026 |access-date=April 26, 2026}}</ref>
 | timezone = [[Eastern Daylight Time|EDT]]; [[UTC−04:00]]
-| location = [[Washington Hilton]]<br />[[Washington, DC]], US
+| location = [[Washington Hilton]]<br />[[Washington, D.C.]], U.S.
 | coordinates = {{coord|38|54|59|N|77|02|43|W|type:event_region:US-DC|display=inline,title}}
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
 | weapons = * [[12-gauge]] [[Mossberg Maverick 88]] [[pump-action shotgun]]
