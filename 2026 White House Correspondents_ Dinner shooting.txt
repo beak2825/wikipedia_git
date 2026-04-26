@@ -1,9 +1,9 @@
-=== Wikipedia Revision #360 ===
+=== Wikipedia Revision #361 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351182111
-Timestamp: 2026-04-26T12:54:29Z
-Editor: Axios512
-Comment: /* Suspect */
+Revision ID: 1351182406
+Timestamp: 2026-04-26T12:57:37Z
+Editor: Randy Kryn
+Comment: uppercase 'dinner' per the n-grams
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -14,7 +14,7 @@ Comment: /* Suspect */
 {{Infobox civilian attack
 | title = 2026 White House Correspondents' Dinner shooting
 | image = File:Hilton Washington - view from T Street.JPG
-| caption = The White House Correspondents' dinner was held at the [[Washington Hilton]] hotel, seen here in 2010
+| caption = The White House Correspondents' Dinner was held at the [[Washington Hilton]] hotel, seen here in 2010
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
 | time = 8:34 p.m.<ref>{{cite web |last1=Smith |first1=CK |title=Gunfire erupts at WHCA dinner, Trump evacuated |url=https://www.salon.com/2026/04/25/gunfire-erupts-at-whca-dinner-trump-evacuated/ |website=[[Salon.com]] |date=April 25, 2026 |access-date=April 26, 2026}}</ref>
