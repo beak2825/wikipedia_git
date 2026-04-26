@@ -1,7 +1,7 @@
-=== Wikipedia Revision #409 ===
+=== Wikipedia Revision #410 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351207768
-Timestamp: 2026-04-26T16:27:20Z
+Revision ID: 1351207923
+Timestamp: 2026-04-26T16:28:43Z
 Editor: AGiantPulsatingMindisaTerribleThingtoWaste
 Comment: /* Suspect */
 ======================================================================
@@ -69,6 +69,9 @@ Trump remained inside the hotel in a secure area while officials assessed the si
 | criminal_charge   = One count of using a firearm during a crime of violence, and one count of assault on a federal officer using a dangerous weapon.
 | locations         = [[Washington Hilton]]
 | targets           = President [[Donald Trump]]
+| weapons           = * [[Shotgun]]
+* [[Handgun]]
+* Multiple [[knives]]
 }}
 
 A suspect<!-- Please follow WP:BLPCRIME --> was taken into custody near the screening area outside of the banquet hall. Initial radio communications from Secret Service agents indicated the shooter was in custody. The FBI subsequently confirmed that a suspect was in custody but provided no further details.<ref name="nyt-live-sus-detained"/> The [[United States Secret Service]] confirmed the incident in a statement, saying it was investigating a shooting incident near the main magnetometer screening area in coordination with the [[Metropolitan Police Department of the District of Columbia|Metropolitan Police Department]].<ref name=":2">{{cite web |last1=McDaniel |first1=Eric |title=Trump rushed from White House Correspondents' Dinner after shooting incident |url=https://www.npr.org/2026/04/25/nx-s1-5799544/trump-white-house-correspondents-dinner |website=[[NPR]] |access-date=April 26, 2026 }}</ref> The suspect was carrying a shotgun, handgun and knives.<ref name=":3" /> U.S. Attorney [[Jeanine Pirro]], who was present at the White House Correspondents' Dinner during the shooting, stated that he will be preliminarily charged with two charges of "using a firearm during a crime of violence, and assault on a federal officer using a dangerous weapon", but stated that other charges could be filed later. <ref name="APNewsLive">{{cite web |title=Live updates: Trump unharmed after shooting incident outside the White House correspondents' dinner |url=https://apnews.com/live/trump-shooting-correspondents-dinner |editor=Yee, Curtis |website=apnews.com |publisher=[[Associated Press]] |date=April 25, 2026 |access-date=April 25, 2026 }}</ref><ref name=":5" /><ref name="CBS" /> Interim Washington, D.C., police chief Jeffery Carroll said the suspect was taken to the hospital despite not being hit by gunfire and that investigators believe he was staying at the hotel as a guest.<ref name="APNewsLive" />
