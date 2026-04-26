@@ -1,9 +1,9 @@
-=== Wikipedia Revision #247 ===
+=== Wikipedia Revision #248 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351140002
-Timestamp: 2026-04-26T04:17:42Z
-Editor: ARandomName123
-Comment: expaand a bit on initial shooting
+Revision ID: 1351140033
+Timestamp: 2026-04-26T04:18:16Z
+Editor: WKHR
+Comment: Fixed up formatting on capitalization of 'dinner.'
 ======================================================================
 
 {{Short description|Shooting in Washington, D.C.}}
@@ -12,9 +12,9 @@ Comment: expaand a bit on initial shooting
 {{Use American English|date=April 2026}}
 {{Use mdy dates|date=April 2026}}
 {{Infobox civilian attack
-| title = 2026 White House Correspondents' Dinner shooting
+| title = 2026 White House Correspondents' dinner shooting
 | image = File:Hilton Washington - view from T Street.JPG
-| caption = The White House Correspondents' Dinner was held at the [[Washington Hilton]] hotel
+| caption = The White House Correspondents' dinner was held at the [[Washington Hilton]] hotel, seen here in 2010
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
 | time = 8:40 p.m.
@@ -33,7 +33,7 @@ Comment: expaand a bit on initial shooting
 | motive = Under investigation 
 }}
 
-On the evening of April 25, 2026, gunshots were fired near the main security screening area of the annual [[White House Correspondents' Dinner|White House Correspondents' dinner]] at the [[Washington Hilton]] hotel in [[Washington, D.C.]] President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|US Secret Service]]. This was the first White House Correspondents' dinner Trump attended as a sitting president.
+On the evening of April 25, 2026, gunshots were fired near the main security screening area of the annual [[White House Correspondents' dinner]] at the [[Washington Hilton]] hotel in [[Washington, D.C.]] President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|US Secret Service]]. This was the first White House Correspondents' dinner Trump attended as a sitting president.
 
 A suspect was taken into custody near the magnetometer screening area, located outside of the banquet hall. One law enforcement officer was struck in a bullet-resistant vest and is expected to recover. No other injuries were reported.
 
@@ -81,7 +81,7 @@ Shortly after the incident, Trump posted on [[Truth Social]]: "Quite an evening 
 Trump later said the venue "was not a particularly secure building" and used it as support for the existence of the [[White House State Ballroom|White House Ballroom]].<ref>{{Cite news |date=2026-04-26 |title=Live Updates: Trump Speaks After Gunfire Near Correspondents' Dinner |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=2026-04-26 |work=The New York Times |language=en-US |issn=0362-4331}}</ref>
 
 ====US Secret Service====
-The US Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' Dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
+The US Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
 
 ==See also==
 {{portal|Washington, D.C.}}
