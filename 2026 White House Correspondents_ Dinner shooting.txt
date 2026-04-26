@@ -1,9 +1,9 @@
-=== Wikipedia Revision #502 ===
+=== Wikipedia Revision #503 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351243468
-Timestamp: 2026-04-26T20:49:39Z
-Editor: AGiantPulsatingMindisaTerribleThingtoWaste
-Comment: /* Suspect */
+Revision ID: 1351243479
+Timestamp: 2026-04-26T20:49:43Z
+Editor: EclecticEnnui
+Comment: /* State visit by Charles III to the United States */
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -103,7 +103,7 @@ The US Secret Service issued an official statement confirming the investigation 
 
 === State visit by Charles III to the United States ===
 {{Main|State visit by Charles III to the United States}}
-[[Charles III|King Charles III]] and [[Queen Camilla]] are expected to make a state visit to the United States between April 27 and 30, which includes meeting both Trump and Melania. After the shooting, [[Buckingham Palace]] announced that the state visit will still go as planned, but that the shooting incident has resulted in increased security, what adjustments have been made to the state visit because of the shooting has not been publicly announced. <ref>{{Cite web |date=2026-04-26 |title=King's US visit will go ahead as planned, Buckingham Palace says |url=https://www.bbc.co.uk/news/articles/cz0e0rn179eo |access-date=2026-04-26 |website=BBC News |language=en-GB}}</ref><ref>{{Cite web |last=Ship |first=Chris |date=26 April 2026 |title=Review of security underway ahead of King's already high-stakes visit to USA |url=https://www.itv.com/news/2026-04-26/review-of-security-underway-ahead-of-the-kings-high-stakes-visit-to-us |access-date=26 April 2026 |website=[[ITV News]]}}</ref>
+[[Charles III|King Charles III]] and [[Queen Camilla]] are expected to make a state visit to the United States between April 27 and 30, which includes meeting both Trump and Melania. After the shooting, [[Buckingham Palace]] announced that the state visit will still go as planned, but that the shooting incident has resulted in increased security, what adjustments have been made to the state visit because of the shooting has not been publicly announced.<ref>{{Cite web |date=2026-04-26 |title=King's US visit will go ahead as planned, Buckingham Palace says |url=https://www.bbc.co.uk/news/articles/cz0e0rn179eo |access-date=2026-04-26 |website=BBC News |language=en-GB}}</ref><ref>{{Cite web |last=Ship |first=Chris |date=26 April 2026 |title=Review of security underway ahead of King's already high-stakes visit to USA |url=https://www.itv.com/news/2026-04-26/review-of-security-underway-ahead-of-the-kings-high-stakes-visit-to-us |access-date=26 April 2026 |website=[[ITV News]]}}</ref>
 
 ==Analysis and conspiracy theories==
 
