@@ -1,9 +1,9 @@
-=== Wikipedia Revision #424 ===
+=== Wikipedia Revision #425 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351212614
-Timestamp: 2026-04-26T17:05:43Z
-Editor: SirJustinfranklin
-Comment: /* Suspect */ manfesto > manifesto
+Revision ID: 1351212868
+Timestamp: 2026-04-26T17:07:29Z
+Editor: Stormm001
+Comment: “Records show that Allen purchased a Maverick 12 gauge shotgun in August 2025. And records show he purchased an Armscor Precision .38 semi-automatic pistol in October 2023.“
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -25,7 +25,7 @@ Comment: /* Suspect */ manfesto > manifesto
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
 | weapons = * [[Shotgun]]
 * [[Handgun]]
-* Multiple [[knives]]
+* Multiple [[knives]]<ref>{{cite news|url=https://www.nbcnews.com/news/us-news/shooting-suspect-white-house-correspondents-dinner-cole-thomas-allen-rcna342146|title=Suspect in White House Correspondents’ dinner shooting wrote of targeting Trump administration|publisher=[[NBC News]]|date=April 25, 2026}}</ref>
 | fatalities = 0
 | injuries = 1
 | accused = <!-- Do NOT add a name until there is a conviction -->
