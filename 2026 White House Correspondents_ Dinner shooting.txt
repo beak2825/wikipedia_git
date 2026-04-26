@@ -1,13 +1,12 @@
-=== Wikipedia Revision #513 ===
+=== Wikipedia Revision #514 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351249394
-Timestamp: 2026-04-26T21:29:22Z
+Revision ID: 1351249479
+Timestamp: 2026-04-26T21:29:53Z
 Editor: Generalissima
-Comment: Generalissima moved page [[2026 White House Correspondents' dinner shooting]] to [[2026 White House Correspondents' Dinner shooting]]: Revert undiscussed move ([[WP:RMUM]])
+Comment: reverted move, thus no longer needed
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
-{{Requested move notice|1=2026 White House Correspondents' Dinner shooting|2=Talk:2026 White House Correspondents' dinner shooting#Requested move 26 April 2026 (2)}}
 {{pp-extended|small=yes}}
 {{Current event|date=April 2026|2=recent shooting}}
 {{Use American English|date=April 2026}}
