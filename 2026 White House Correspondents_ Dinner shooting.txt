@@ -1,9 +1,9 @@
-=== Wikipedia Revision #243 ===
+=== Wikipedia Revision #244 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351138803
-Timestamp: 2026-04-26T04:02:47Z
-Editor: Einsof
-Comment: /* Background */
+Revision ID: 1351138835
+Timestamp: 2026-04-26T04:03:22Z
+Editor: Staraction
+Comment: /* Suspect */ removing image & potentially identifying info of individual in custody, please seek consensus for changes @ [[Talk:2026 White House Correspondents' dinner shooting#WP:BLPCRIME]]
 ======================================================================
 
 {{Short description|Shooting in Washington, D.C.}}
@@ -65,8 +65,7 @@ Trump remained inside the hotel in a secure area while officials assessed the si
 
 ==Suspect==
 <!-- please see the WP:BLPCRIME discussion on the talk page before adding any information regarding a suspect or perpetrator! -->
-[[File:April 2026 WH correspondents suspect 02.jpg|thumb|The suspect being detained following the incident]]
-The suspect, a 31-year-old [[Tutoring|tutor]] from [[Torrance, California]] <!-- Please follow WP:BLPCRIME --> was taken into custody near the magnetometer screening area, which is located outside of the banquet hall. Initial radio communications from Secret Service agents indicated the shooter was in custody. The [[Federal Bureau of Investigation|FBI]] subsequently confirmed that a suspect was in custody but provided no further details.<ref name="nyt-live-sus-detained"/> It remained unclear how the suspect entered the secured portion of the venue, past the magnetometer checkpoints.<ref name=":1" /> The [[United States Secret Service]] confirmed the incident in a statement, saying it was investigating "a shooting incident near the main magnetometer screening area" in coordination with the [[Metropolitan Police Department of the District of Columbia|Metropolitan Police Department]].<ref name=":2">{{cite web |title=Trump rushed from White House Correspondents' Dinner after shooting incident |url=https://www.npr.org/2026/04/25/nx-s1-5799544/trump-white-house-correspondents-dinner |website=[[NPR]] |access-date=April 26, 2026}}</ref>
+A suspect<!-- Please follow WP:BLPCRIME --> was taken into custody near the magnetometer screening area, which is located outside of the banquet hall. Initial radio communications from Secret Service agents indicated the shooter was in custody. The [[Federal Bureau of Investigation|FBI]] subsequently confirmed that a suspect was in custody but provided no further details.<ref name="nyt-live-sus-detained"/> It remained unclear how the suspect entered the secured portion of the venue, past the magnetometer checkpoints.<ref name=":1" /> The [[United States Secret Service]] confirmed the incident in a statement, saying it was investigating "a shooting incident near the main magnetometer screening area" in coordination with the [[Metropolitan Police Department of the District of Columbia|Metropolitan Police Department]].<ref name=":2">{{cite web |title=Trump rushed from White House Correspondents' Dinner after shooting incident |url=https://www.npr.org/2026/04/25/nx-s1-5799544/trump-white-house-correspondents-dinner |website=[[NPR]] |access-date=April 26, 2026}}</ref>
 
 U.S. Attorney [[Jeanine Pirro]] stated that he will be preliminarily charged with "using a firearm during a crime of violence, and assault on a federal officer using a dangerous weapon".<ref name=APNewsLive>{{cite web|title=Live updates: Trump unharmed after shooting incident outside the White House correspondents’ dinner|url=https://apnews.com/live/trump-shooting-correspondents-dinner|editor=Yee, Curtis|website=apnews.com|publisher=[[Associated Press]]|date=April 25, 2026|access-date=April 25, 2026}}</ref>
 
