@@ -1,9 +1,9 @@
-=== Wikipedia Revision #444 ===
+=== Wikipedia Revision #445 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351217958
-Timestamp: 2026-04-26T17:48:31Z
-Editor: Rich Farmbrough
-Comment: /* Evacuation */ Cabinet is not a proper noun.
+Revision ID: 1351218508
+Timestamp: 2026-04-26T17:53:14Z
+Editor: RTSthestardust
+Comment: /* Suspect */ better crop
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -62,7 +62,7 @@ Trump remained inside the hotel in a secure area while officials assessed the si
 ==Suspect==
 <!-- please see the WP:BLPCRIME discussion on the talk page before adding any information regarding a suspect or perpetrator! -->{{Infobox criminal
 | name              = Cole Tomas Allen
-| image             = Driver's license photo of Cole Tomas Allen.webp
+| image             = Driver's license photo of Cole Tomas Allen (portrait crop).webp
 | caption           = Allen's driver's license photo
 | birth_date        = {{Birth date and age|1995|4|11}}
 | birth_place       = [[Torrance, California]], US
