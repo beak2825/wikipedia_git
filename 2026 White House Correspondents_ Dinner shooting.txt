@@ -1,9 +1,9 @@
-=== Wikipedia Revision #282 ===
+=== Wikipedia Revision #283 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351153805
-Timestamp: 2026-04-26T06:51:38Z
-Editor: Celjski Grad
-Comment: Shooting was not at the Watergate
+Revision ID: 1351155197
+Timestamp: 2026-04-26T07:11:25Z
+Editor: PublicDomainFan08
+Comment: /* Aftermath */
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -70,6 +70,7 @@ US Attorney [[Jeanine Pirro]] stated that he will be preliminarily charged with 
 Interim Washington, D.C., police chief Jeffery Carroll said the suspect was taken to the hospital despite not being hit by gunfire and that investigators believe he was staying at the hotel as a guest.<ref name=APNewsLive/>
 
 ==Aftermath==
+[[File:President Trump Delivers Remarks, Apr. 25, 2026.webm|thumb|President Trump addresses the press, one hour following the shooting]]
 Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the ballroom from the stage, announcing that the program would continue momentarily.<ref>{{cite web |date=April 25, 2026 |title=Trump evacuated from White House Correspondents' Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |website=[[Politico]] |access-date=April 26, 2026}}</ref> However, by approximately 9:20&nbsp;p.m. EDT, security personnel began clearing out the ballroom, effectively canceling the event for the evening. Jiang later announced from the stage that Trump planned to give a briefing from the White House and that the dinner would be rescheduled within 30 days.<ref name=":2" />
 
 ===Responses===
