@@ -1,9 +1,9 @@
-=== Wikipedia Revision #539 ===
+=== Wikipedia Revision #540 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351262164
-Timestamp: 2026-04-26T23:21:46Z
-Editor: CVDX
-Comment: /* International */
+Revision ID: 1351262346
+Timestamp: 2026-04-26T23:23:36Z
+Editor: ImVeryStupid
+Comment: 
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -146,4 +146,5 @@ The main reported false narratives are:
 [[Category:Non-fatal shootings in the United States]]
 [[Category:Political violence in the United States]]
 [[Category:Second presidency of Donald Trump]]
+[[Category:Torrance, California]]
 [[Category:White House Correspondents' Association]]
