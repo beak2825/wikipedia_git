@@ -1,9 +1,9 @@
-=== Wikipedia Revision #348 ===
+=== Wikipedia Revision #349 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351180818
-Timestamp: 2026-04-26T12:40:55Z
-Editor: BasicWriting
-Comment: /* International */ Updates.
+Revision ID: 1351180914
+Timestamp: 2026-04-26T12:41:57Z
+Editor: Family27390
+Comment: removed [[Category:Non-fatal shootings]]; added [[Category:Non-fatal shootings in the United States]] using [[WP:HC|HotCat]]
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -103,6 +103,6 @@ Writing in ''[[El País]]'', Iker Seisdedos assessed the shooting as a third att
 [[Category:Attacks in Washington, D.C.]]
 [[Category:Attacks on hotels in the United States]]
 [[Category:Failed assassination attempts in the United States]]
-[[Category:Non-fatal shootings]]
+[[Category:Non-fatal shootings in the United States]]
 [[Category:Second presidency of Donald Trump]]
 [[Category:White House Correspondents' Association]]
