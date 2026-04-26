@@ -1,9 +1,9 @@
-=== Wikipedia Revision #557 ===
+=== Wikipedia Revision #558 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351269185
-Timestamp: 2026-04-27T00:16:17Z
-Editor: AGiantPulsatingMindisaTerribleThingtoWaste
-Comment: /* State visit by Charles III to the United States */
+Revision ID: 1351270149
+Timestamp: 2026-04-27T00:24:15Z
+Editor: Pondering my orb
+Comment: Clarified
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -26,7 +26,7 @@ Comment: /* State visit by Charles III to the United States */
 * [[.38 Super|.38-caliber]] [[Rock Island Armory 1911 series|Armscor Precision]] [[semi-automatic handgun]]
 * Multiple [[knives]]<ref>{{cite news|url=https://www.nbcnews.com/news/us-news/shooting-suspect-white-house-correspondents-dinner-cole-thomas-allen-rcna342146|title=Suspect in White House Correspondents' dinner shooting wrote of targeting Trump administration|publisher=[[NBC News]]|date=April 25, 2026}}</ref>
 | fatalities = 0
-| injuries = 2 (1 from gunfire, including the suspect)
+| injuries = 2 (1 from gunfire, suspect sustained non-gunshot wounds)
 | accused = <!-- Do NOT add a name until there is a conviction -->
 | perpetrator = <!-- Do NOT add a name until there is a conviction -->
 | type = {{hlist |Political violence<ref name ="CBS" />| |shooting}}
