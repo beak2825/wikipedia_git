@@ -1,9 +1,9 @@
-=== Wikipedia Revision #294 ===
+=== Wikipedia Revision #295 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351160294
-Timestamp: 2026-04-26T08:20:37Z
-Editor: Pachu Kannan
-Comment: The suspect reportedly told law enforcement he was trying to assassinate officials from the Trump Adminstration.
+Revision ID: 1351160754
+Timestamp: 2026-04-26T08:27:30Z
+Editor: Maxeto0910
+Comment: period after sentence
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -14,7 +14,7 @@ Comment: The suspect reportedly told law enforcement he was trying to assassinat
 {{Infobox civilian attack
 | title = 2026 White House Correspondents' dinner shooting
 | image = File:Hilton Washington - view from T Street.JPG
-| caption = The White House Correspondents' dinner was held at the [[Washington Hilton]] hotel, seen here in 2010
+| caption = The White House Correspondents' dinner was held at the [[Washington Hilton]] hotel, seen here in 2010.
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
 | time = 8:40 p.m.
@@ -72,7 +72,7 @@ Interim Washington, D.C., police chief Jeffery Carroll said the suspect was take
 According to social media posts attributed to the suspect, he is a highly educated teacher and amateur video game developer.<ref>{{Cite web |date=April 26, 2026 |title=Accused WH correspondents' dinner attacker is tutor and computer programmer from California |url=https://apnews.com/article/trump-correspondents-dinner-shooter-cole-tomas-allen-ea98b14e839217985bd7cf5ab169fb65 |access-date=April 26, 2026 |website=[[Associated Press]] |language=en }}</ref>
 
 ==Aftermath==
-[[File:President Trump Delivers Remarks, Apr. 25, 2026.webm|thumb|President Trump addresses the press, one hour following the shooting]]
+[[File:President Trump Delivers Remarks, Apr. 25, 2026.webm|thumb|President Trump addresses the press, one hour following the shooting.]]
 Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the ballroom from the stage, announcing that the program would continue momentarily.<ref>{{cite web |date=April 25, 2026 |title=Trump evacuated from White House Correspondents' Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |website=[[Politico]] |access-date=April 26, 2026 }}</ref> However, by approximately 9:20&nbsp;p.m. EDT, security personnel began clearing out the ballroom, effectively canceling the event for the evening. Jiang later announced from the stage that Trump planned to give a briefing from the White House and that the dinner would be rescheduled within 30 days.<ref name=":2" /> The suspect reportedly told law enforcement he was trying to assassinate officials from the [[Second presidency of Donald Trump|Trump Adminstration.]]<ref>{{Cite news |title=Report: White House Correspondents' Dinner shooting suspect told law enforcement he was targeting Trump officials |url=https://www.haaretz.com/israel-news/israel-security/2026-04-26/ty-article-live/trump-safe-after-being-rushed-from-washington-dinner-shooter-in-custody/0000019d-c7e6-d2d7-af9f-dfe6eeca0000?liveBlogItemId=826931940#826931940 |work=[[Haaretz]]}}</ref>
 
 ===Responses===
