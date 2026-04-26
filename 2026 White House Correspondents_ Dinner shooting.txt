@@ -1,9 +1,9 @@
-=== Wikipedia Revision #364 ===
+=== Wikipedia Revision #365 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351182767
-Timestamp: 2026-04-26T13:01:35Z
-Editor: Sakiv
-Comment: 
+Revision ID: 1351183565
+Timestamp: 2026-04-26T13:10:16Z
+Editor: Another Believer
+Comment: -pipe
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -88,9 +88,9 @@ Writing in ''[[El País]]'', Iker Seisdedos assessed the shooting as a third att
 ==See also==
 {{portal|Washington, DC}}
 * [[2026 in Washington, D.C.|2026 in Washington, DC]]
+* [[Attack on Paul Pelosi]]
 * [[Attempted assassination of Ronald Reagan]], which occurred at the same hotel
 * [[Congressional baseball shooting]]
-* [[Attack on Paul Pelosi|Hammering of Paul Pelosi]]
 * [[Security incidents involving Donald Trump]]
 
 ==References==
