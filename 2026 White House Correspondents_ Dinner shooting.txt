@@ -1,8 +1,8 @@
-=== Wikipedia Revision #500 ===
+=== Wikipedia Revision #501 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351242842
-Timestamp: 2026-04-26T20:45:51Z
-Editor: Dhawk790
+Revision ID: 1351243131
+Timestamp: 2026-04-26T20:47:32Z
+Editor: ElhamHusey
 Comment: /* Suspect */
 ======================================================================
 
@@ -71,7 +71,7 @@ Trump remained inside the hotel in a secure area while officials assessed the si
 | desth_date        = 
 | desth_place       = 
 | education         = [[California Institute of Technology]] ([[Bachelor of Science|BS]])<br>[[California State University, Dominguez Hills]] ([[Master of Science|MS]])
-| occupation        = [[Tutoring]] [[teacher]], [[video game developer]]
+| occupation        = {{hlist|[[Tutoring]] [[teacher]]|[[video game developer]]}}
 | criminal_charge   = <!-- Not yet filed. One count of using a firearm during a crime of violence, and one count of assault on a federal officer using a dangerous weapon. -->
 | locations         = [[Washington Hilton]]
 | targets           = Officials in the [[Second cabinet of Donald Trump|Trump administration]]
