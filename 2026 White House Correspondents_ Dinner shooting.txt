@@ -1,9 +1,9 @@
-=== Wikipedia Revision #417 ===
+=== Wikipedia Revision #418 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351211830
-Timestamp: 2026-04-26T17:00:11Z
+Revision ID: 1351211890
+Timestamp: 2026-04-26T17:00:36Z
 Editor: Cena332
-Comment: Metropolitan Police Chief Jeffery Carroll said 8:36 p.m.
+Comment: 
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -18,7 +18,7 @@ Comment: Metropolitan Police Chief Jeffery Carroll said 8:36 p.m.
 | caption = The White House Correspondents' Dinner was held at the [[Washington Hilton]] hotel, seen here in 2010
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
-| time = 8:36 p.m.<ref>{{cite web |title=What we know about the White House Correspondents' dinner shooting |url=https://www.nbcnews.com/politics/politics-news/what-we-know-white-house-correspondents-dinner-shooting-rcna342143 |website=[[NBC News]] |date=April 25, 2026 |access-date=April 26, 2026</ref>
+| time = 8:36 p.m.<ref>{{cite web |title=What we know about the White House Correspondents' dinner shooting |url=https://www.nbcnews.com/politics/politics-news/what-we-know-white-house-correspondents-dinner-shooting-rcna342143 |website=[[NBC News]] |date=April 25, 2026 |access-date=April 26, 2026}}</ref>
 | timezone = [[Eastern Daylight Time|EDT]]; [[UTC−04:00]]
 | location = [[Washington Hilton]]<br />[[Washington, DC]], US
 | coordinates = {{coord|38|54|59|N|77|02|43|W|type:event_region:US-DC|display=inline,title}}
