@@ -1,9 +1,9 @@
-=== Wikipedia Revision #244 ===
+=== Wikipedia Revision #245 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351138835
-Timestamp: 2026-04-26T04:03:22Z
+Revision ID: 1351138935
+Timestamp: 2026-04-26T04:04:40Z
 Editor: Staraction
-Comment: /* Suspect */ removing image & potentially identifying info of individual in custody, please seek consensus for changes @ [[Talk:2026 White House Correspondents' dinner shooting#WP:BLPCRIME]]
+Comment: rm info re. individual in custody per previous edit
 ======================================================================
 
 {{Short description|Shooting in Washington, D.C.}}
@@ -35,7 +35,7 @@ Comment: /* Suspect */ removing image & potentially identifying info of individu
 
 On the evening of April 25, 2026, gunshots were fired near the main security screening area of the annual [[White House Correspondents' Dinner|White House Correspondents' dinner]] at the [[Washington Hilton]] hotel in [[Washington, D.C.]] President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|US Secret Service]]. This was the first White House Correspondents' dinner Trump attended as a sitting president.
 
-The suspect, a 31-year-old former [[tutoring]] [[teacher]] from [[Torrance, California]], was taken into custody. One law enforcement officer was struck in a bullet-resistant vest and is expected to recover. No other injuries were reported.
+A suspect was taken into custody near the magnetometer screening area, located outside of the banquet hall. One law enforcement officer was struck in a bullet-resistant vest and is expected to recover. No other injuries were reported.
 
 After the shooting, Trump reiterated the need for a [[White House Ballroom]].
 
