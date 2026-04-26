@@ -1,9 +1,9 @@
-=== Wikipedia Revision #571 ===
+=== Wikipedia Revision #572 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351276012
-Timestamp: 2026-04-27T01:05:28Z
-Editor: Yacàwotçã
-Comment: /* Analysis and conspiracy theories */original research
+Revision ID: 1351277634
+Timestamp: 2026-04-27T01:17:26Z
+Editor: Einsof
+Comment: /* Aftermath */ doesn't need its own section heading
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -94,8 +94,6 @@ Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the 
 
 Other media galas planned for the same night in Washington, D.C., continued unabated, including events associated with [[Substack]], [[MS NOW]], and ''[[Time (magazine)|Time]]''.<ref name="HoltermannNYT">{{cite news|first=Callie|last=Holtermann|title=D.C. media parties go on, despite news of gunfire.|url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting/dc-media-parties-go-on-despite-news-of-gunfire|date=2026-04-26|work=[[The New York Times]]|access-date=2026-04-26}}</ref> Oz Pearlman, who had been entertaining Trump at the Correspondents' Dinner in the moments before the shooting, arrived at the MS NOW event feeling "shook up" but glad that the parties were going on.<ref name=HoltermannNYT />
 
-=== State visit by King Charles III to the United States ===
-{{Main|State visit by Charles III to the United States}}
 [[Charles III|King Charles III]] and [[Queen Camilla]] are expected to make a state visit to the United States between the 27th and 30th of April, which includes meeting both Trump and Melania. After the shooting, [[Buckingham Palace]] announced that the state visit will still go on as planned, but that the shooting incident has resulted in increased security, yet what adjustments have been made to the state visit because of the shooting has not been publicly announced. <ref>{{Cite web |date=2026-04-26 |title=King's US visit will go ahead as planned, Buckingham Palace says |url=https://www.bbc.co.uk/news/articles/cz0e0rn179eo |access-date=2026-04-26 |website=[[BBC News]] |language=en-GB}}</ref><ref>{{Cite web |last=Ship |first=Chris |date=26 April 2026 |title=Review of security underway ahead of King's already high-stakes visit to USA |url=https://www.itv.com/news/2026-04-26/review-of-security-underway-ahead-of-the-kings-high-stakes-visit-to-us |access-date=26 April 2026 |website=[[ITV News]]}}</ref>
 
 == Responses ==
