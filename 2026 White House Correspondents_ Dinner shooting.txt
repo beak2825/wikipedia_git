@@ -1,9 +1,9 @@
-=== Wikipedia Revision #425 ===
+=== Wikipedia Revision #426 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351212868
-Timestamp: 2026-04-26T17:07:29Z
-Editor: Stormm001
-Comment: “Records show that Allen purchased a Maverick 12 gauge shotgun in August 2025. And records show he purchased an Armscor Precision .38 semi-automatic pistol in October 2023.“
+Revision ID: 1351212887
+Timestamp: 2026-04-26T17:07:39Z
+Editor: Cena332
+Comment: Corrected date of article
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -18,7 +18,7 @@ Comment: “Records show that Allen purchased a Maverick 12 gauge shotgun in Aug
 | caption = The White House Correspondents' Dinner was held at the [[Washington Hilton]] hotel, seen here in 2010
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
-| time = 8:36 p.m.<ref name="nbcnews">{{cite web |title=What we know about the White House Correspondents' dinner shooting |url=https://www.nbcnews.com/politics/politics-news/what-we-know-white-house-correspondents-dinner-shooting-rcna342143 |website=[[NBC News]] |date=April 25, 2026 |access-date=April 26, 2026}}</ref>
+| time = 8:36 p.m.<ref name="nbcnews">{{cite web |title=What we know about the White House Correspondents' dinner shooting |url=https://www.nbcnews.com/politics/politics-news/what-we-know-white-house-correspondents-dinner-shooting-rcna342143 |website=[[NBC News]] |date=April 26, 2026 |access-date=April 26, 2026}}</ref>
 | timezone = [[Eastern Daylight Time|EDT]]; [[UTC−04:00]]
 | location = [[Washington Hilton]]<br />[[Washington, DC]], US
 | coordinates = {{coord|38|54|59|N|77|02|43|W|type:event_region:US-DC|display=inline,title}}
