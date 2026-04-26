@@ -1,7 +1,7 @@
-=== Wikipedia Revision #410 ===
+=== Wikipedia Revision #411 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351207923
-Timestamp: 2026-04-26T16:28:43Z
+Revision ID: 1351208554
+Timestamp: 2026-04-26T16:33:55Z
 Editor: AGiantPulsatingMindisaTerribleThingtoWaste
 Comment: /* Suspect */
 ======================================================================
@@ -65,6 +65,8 @@ Trump remained inside the hotel in a secure area while officials assessed the si
 | image             = Driver's license photo of Cole Tomas Allen.webp
 | caption           = Allen's driver's license photo
 | birth_date        = {{birth based on age as of date | 31| 2026| 4| 26}}
+| education         = * [[Mechanical engineering]] degree, [[California Institute of Technology]] (2017)
+* [[Computer science]], Master's, [[California State University]] (2025)
 | occupation        = [[Teacher]]
 | criminal_charge   = One count of using a firearm during a crime of violence, and one count of assault on a federal officer using a dangerous weapon.
 | locations         = [[Washington Hilton]]
