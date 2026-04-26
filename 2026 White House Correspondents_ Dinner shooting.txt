@@ -1,9 +1,9 @@
-=== Wikipedia Revision #506 ===
+=== Wikipedia Revision #507 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351245790
-Timestamp: 2026-04-26T21:04:49Z
+Revision ID: 1351245877
+Timestamp: 2026-04-26T21:05:23Z
 Editor: ImVeryStupid
-Comment: /* Suspect */
+Comment: 
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -27,7 +27,7 @@ Comment: /* Suspect */
 * [[.38 Super|.38-caliber]] [[Rock Island Armory 1911 series|Armscor Precision]] [[semi-automatic handgun]]
 * Multiple [[knives]]<ref>{{cite news|url=https://www.nbcnews.com/news/us-news/shooting-suspect-white-house-correspondents-dinner-cole-thomas-allen-rcna342146|title=Suspect in White House Correspondents’ dinner shooting wrote of targeting Trump administration|publisher=[[NBC News]]|date=April 25, 2026}}</ref>
 | fatalities = 0
-| injuries = 1
+| injuries = 2 (1 from gunfire, including the suspect)
 | accused = <!-- Do NOT add a name until there is a conviction -->
 | perpetrator = <!-- Do NOT add a name until there is a conviction -->
 | type = {{hlist |Political violence<ref name ="CBS" />| |shooting}}
