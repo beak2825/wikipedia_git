@@ -1,9 +1,9 @@
-=== Wikipedia Revision #319 ===
+=== Wikipedia Revision #320 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351173415
-Timestamp: 2026-04-26T11:15:39Z
+Revision ID: 1351173617
+Timestamp: 2026-04-26T11:18:02Z
 Editor: Einsof
-Comment: /* Reception and analysis */ New York Times
+Comment: /* Reception and analysis */
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -89,7 +89,7 @@ World leaders, among them [[Mark Carney]] of [[Canada]], [[Claudia Sheinbaum]] o
 
 ==Reception and analysis==
 
-Writing in ''[[El País]]'', Iker Seisdedos reckoned the shooting as the third attempt on Trump's life and took it as "another sign of the increasingly tense atmosphere in the United States", framed against a backdrop of far-right [[American militia movement|armed militias]] and a sequence of attacks or plots against other politically freighted figures, including [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], [[Charlie Kirk]], and [[January 6 attack|both houses of Congress writ large]].<ref name=SeisdedosPaís /> [[Luke Broadwater]], White House correspondent in the ''[[New York Times]]'', touched many of the same themes.<ref>{{cite news|last=Broadwater|first=Luke|url=https://www.nytimes.com/2026/04/26/us/politics/trump-gunman-security-violence.html|title=Again, a Gunman Got Perilously Close to Trump|work=New York Times|date=2026-04-26}}</ref>
+Writing in ''[[El País]]'', Iker Seisdedos reckoned the shooting as the third attempt on Trump's life and took it as "another sign of the increasingly tense atmosphere in the United States", framed against a backdrop of far-right [[American militia movement|armed militias]] and a sequence of attacks or plots against other politically freighted figures, including [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], [[Charlie Kirk]], and [[January 6 attack|both houses of Congress writ large]].<ref name=SeisdedosPaís /> [[Luke Broadwater]], White House correspondent in the ''[[New York Times]]'', saw many of the same elements at play.<ref>{{cite news|last=Broadwater|first=Luke|url=https://www.nytimes.com/2026/04/26/us/politics/trump-gunman-security-violence.html|title=Again, a Gunman Got Perilously Close to Trump|work=New York Times|date=2026-04-26}}</ref>
 
 ==See also==
 {{portal|Washington, D.C.}}
