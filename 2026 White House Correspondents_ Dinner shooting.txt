@@ -1,8 +1,8 @@
-=== Wikipedia Revision #480 ===
+=== Wikipedia Revision #481 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351235346
-Timestamp: 2026-04-26T19:54:53Z
-Editor: ImVeryStupid
+Revision ID: 1351235441
+Timestamp: 2026-04-26T19:55:39Z
+Editor: Therequiembellishere
 Comment: /* Suspect */
 ======================================================================
 
@@ -62,20 +62,20 @@ Trump, who had been seated at the head table on the stage, was swiftly surrounde
 Trump remained inside the hotel in a secure area while officials assessed the situation. He departed the Washington Hilton for the White House at approximately 9:45&nbsp;p.m. EDT after law enforcement requested that all attendees leave the venue.<ref name="nyt-live-sus-detained">{{cite news |title=Suspect Detained After Gunfire at Dinner Attended by Trump |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=April 26, 2026 |work=[[The New York Times]] |date=April 25, 2026 }}</ref> One Secret Service agent said that the area was a crime scene.<ref>{{cite news |url=https://bbc.com/news/live/c1je28p42ret?post=asset%3A058d7381-6e8f-4f36-a518-4b4318aa0959#post |title=Huge commotion in ballroom as incident unfolded |last=Bateman |first=Tom |date=April 25, 2026 |access-date=April 25, 2026 |work=[[BBC News]] }}</ref> Among the attendees, [[Charlie Kirk]]'s widow [[Erika Kirk|Erika]] was escorted away in tears.<ref>{{cite news |url=https://bbc.com/news/live/c1je28p42ret?post=asset%3Ad293cd7d-e89a-4253-b4e5-bc71559b0d12#post |title=White House Correspondents' Association board member describes scene |date=April 25, 2026 |access-date=April 25, 2026 |work=[[BBC News]] }}</ref>
 
 ==Suspect==
-<!-- please see the WP:BLPCRIME discussion on the talk page before adding any information regarding a suspect or perpetrator! -->{{Infobox criminal
+{{Infobox criminal<!-- please see the WP:BLPCRIME discussion on the talk page before adding any information regarding a suspect or perpetrator! -->
 | name              = Cole Tomas Allen
 | image             = Driver's license photo of Cole Tomas Allen (portrait crop).webp
 | caption           = Allen's driver's license photo
-| birth_date        = {{Birth date and age|1995|4|11}}
-| birth_place       = [[Torrance, California]], US
-| education         = * [[Mechanical engineering]] degree, [[California Institute of Technology]] (2017)
-* [[Computer science]], master's, [[California State University, Dominguez Hills]] (2025)
+| birth_date        = {{birth date and age|1995|4|11}}
+| birth_place       = [[Torrance, California]], U.S.
+| desth_date        = 
+| desth_place       = 
+| education         = [[California Institute of Technology]] ([[Bachelor of Science|BS]])<br>[[California State University, Dominguez Hills]] ([[Master of Science|MS]])
 | occupation        = [[Tutoring]] [[teacher]], [[video game developer]]
 | criminal_charge   = <!-- Not yet filed. One count of using a firearm during a crime of violence, and one count of assault on a federal officer using a dangerous weapon. -->
 | locations         = [[Washington Hilton]]
 | targets           = Officials in the [[Second cabinet of Donald Trump|Trump administration]]
 }}
-
 A suspect<!-- Please follow WP:BLPCRIME --> was taken into custody near the screening area outside of the banquet hall. Initial radio communications from Secret Service agents indicated the shooter was in custody. The FBI subsequently confirmed that a suspect was in custody but provided no further details.<ref name="nyt-live-sus-detained"/> The [[United States Secret Service]] confirmed the incident in a statement, saying it was investigating a shooting incident near the main [[Metal detector|magnetometer]] screening area in coordination with the [[Metropolitan Police Department of the District of Columbia|Metropolitan Police Department]].<ref name=":2">{{cite web |last1=McDaniel |first1=Eric |title=Trump rushed from White House Correspondents' Dinner after shooting incident |url=https://www.npr.org/2026/04/25/nx-s1-5799544/trump-white-house-correspondents-dinner |website=[[NPR]] |access-date=April 26, 2026 }}</ref> The suspect was carrying a shotgun, handgun and knives.<ref name=":3" />  US Attorney [[Jeanine Pirro]], who was present at the dinner during the shooting, stated that he will be preliminarily charged with two charges of "using a firearm during a crime of violence, and assault on a federal officer using a dangerous weapon", but stated that other charges could be filed later.<ref name="APNewsLive">{{cite web |title=Live updates: Trump unharmed after shooting incident outside the White House correspondents' dinner |url=https://apnews.com/live/trump-shooting-correspondents-dinner |editor=Yee, Curtis |website= |publisher=[[Associated Press]] |date=April 25, 2026 |access-date=April 25, 2026 }}</ref><ref name=":5" /><ref name="CBS" /> Interim Washington, D.C., police chief Jeffery Carroll said the suspect was taken to the hospital despite not being hit by gunfire and that investigators believe he was staying at the hotel as a guest.<ref name="APNewsLive" />
 [[File:April 2026 WH correspondents suspect 02.jpg|thumb|right|Photo posted by President [[Donald Trump]] on [[Truth Social]] of the arrest of Cole Tomas Allen]]
 While the [[Federal Bureau of Investigation|FBI]] has not officially named the suspect, he was named by a number of media outlets, including [[CBS News]] and [[CNN]], as Cole Tomas Allen from [[Torrance, California]].<ref name="CBS" /><ref name=":4" /><ref name=":5" /><ref>{{Cite AV media |url=https://www.youtube.com/watch?v=wm4s6Jhb1LU |title=Confusion and panic at Washington gala |date=2026-04-26 |last=[[AFP News Agency]] |access-date=2026-04-26 |quote=The alleged gunman, identified by US media as 31-year-old Cole Tomas [...] The FBI have not confirmed he was the shooter |via=YouTube}}</ref> A written [[manifesto]] left by Allen at the hotel room stated he was trying to target officials in the [[Second cabinet of Donald Trump|Trump administration]].<ref name="CBS" /> Trump posted images on [[Truth Social]] of Allen lying face down on the ground shirtless, with his hands cuffed behind his back, and surrounded by Secret Service agents.<ref name=":4">{{Cite web |last=Lukiv |first=Jaroslav |date=2026-04-26 |title=Cole Tomas Allen: Suspected gunman at Washington press dinner identified as 31-year-old Californian |url=https://www.bbc.co.uk/news/articles/cr717nglye0o |access-date=2026-04-26 |website=[[BBC News]] |language=en-GB}}</ref> Two law enforcement officers confirmed to [[CBS News]] that Allen worked for C2 Education, a tutoring firm in Torrance, receiving a "Teacher of the Month" award from the company in December 2024.<ref name=":4" /> Allen lived in the [[Greater Los Angeles]] area throughout his entire life, as [[CBS]] reported that Allen has lived in "multiple residences across the Los Angeles area from November 2010 to March 2026", mostly in Torrance, but Allen "also had an address in the [[San Gabriel, California|city of San Gabriel]] between early 2018 and late 2019". Officials also stated that in 2017, Allen earned a [[mechanical engineering]] degree at the [[California Institute of Technology]] while residing in [[Pasadena, California|Pasadena]], and a master's in [[computer science]] at [[California State University, Dominguez Hills]] in 2025.<ref name="CBS" /> 
