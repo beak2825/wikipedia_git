@@ -1,9 +1,9 @@
-=== Wikipedia Revision #426 ===
+=== Wikipedia Revision #427 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351212887
-Timestamp: 2026-04-26T17:07:39Z
-Editor: Cena332
-Comment: Corrected date of article
+Revision ID: 1351213152
+Timestamp: 2026-04-26T17:09:35Z
+Editor: Stormm001
+Comment: 
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -23,8 +23,8 @@ Comment: Corrected date of article
 | location = [[Washington Hilton]]<br />[[Washington, DC]], US
 | coordinates = {{coord|38|54|59|N|77|02|43|W|type:event_region:US-DC|display=inline,title}}
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
-| weapons = * [[Shotgun]]
-* [[Handgun]]
+| weapons = * [[12-gauge]] [[Mossberg Maverick 88]] [[pump-action shotgun]]
+* [[.38 Super|.38-caliber]] [[Rock Island Armory 1911 series|Armscor Precision]] [[semi-automatic handgun]]
 * Multiple [[knives]]<ref>{{cite news|url=https://www.nbcnews.com/news/us-news/shooting-suspect-white-house-correspondents-dinner-cole-thomas-allen-rcna342146|title=Suspect in White House Correspondents’ dinner shooting wrote of targeting Trump administration|publisher=[[NBC News]]|date=April 25, 2026}}</ref>
 | fatalities = 0
 | injuries = 1
