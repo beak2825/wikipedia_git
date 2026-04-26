@@ -1,14 +1,14 @@
-=== Wikipedia Revision #288 ===
+=== Wikipedia Revision #289 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351156090
-Timestamp: 2026-04-26T07:25:35Z
-Editor: Gianluigi02
-Comment: Not necessary detail for infobox
+Revision ID: 1351156235
+Timestamp: 2026-04-26T07:27:59Z
+Editor: EatingCarBatteries
+Comment: 
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
 {{pp-extended|small=yes}}
-{{Current event|date=April 2026}}
+{{Current event|date=April 2026|2=recent shooting}}
 {{Use American English|date=April 2026}}
 {{Use mdy dates|date=April 2026}}
 {{Infobox civilian attack
