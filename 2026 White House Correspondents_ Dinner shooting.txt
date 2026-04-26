@@ -1,7 +1,7 @@
-=== Wikipedia Revision #415 ===
+=== Wikipedia Revision #416 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351211723
-Timestamp: 2026-04-26T16:59:17Z
+Revision ID: 1351211757
+Timestamp: 2026-04-26T16:59:36Z
 Editor: ImVeryStupid
 Comment: /* Suspect */
 ======================================================================
@@ -64,7 +64,7 @@ Trump remained inside the hotel in a secure area while officials assessed the si
 | name              = Cole Tomas Allen
 | image             = Driver's license photo of Cole Tomas Allen.webp
 | caption           = Allen's driver's license photo
-| birth_date        = {{Birth date|1995|4|11}}
+| birth_date        = {{Birth date and age|1995|4|11}}
 | birth_place       = [[Torrance, California]], U.S.
 | education         = * [[Mechanical engineering]] degree, [[California Institute of Technology]] (2017)
 * [[Computer science]], Master's, [[California State University]] (2025)
