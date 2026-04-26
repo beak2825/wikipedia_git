@@ -1,9 +1,9 @@
-=== Wikipedia Revision #355 ===
+=== Wikipedia Revision #356 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351181676
-Timestamp: 2026-04-26T12:49:42Z
-Editor: MrsKoma
-Comment: /* Suspect */
+Revision ID: 1351181692
+Timestamp: 2026-04-26T12:49:50Z
+Editor: Einsof
+Comment: /* Aftermath */ closer to source; attribute
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -65,7 +65,7 @@ Interim Washington, DC, police chief Jeffery Carroll said the suspect was taken 
 
 ==Aftermath==
 [[File:President Trump Delivers Remarks, Apr. 25, 2026.webm|thumb|start=19:16|thumbtime=19:53|President Trump addresses the press, two hours after the shooting]]
-Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the ballroom from the stage, announcing that the program would continue momentarily.<ref>{{cite web |date=April 25, 2026 |title=Trump evacuated from White House Correspondents' Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |website=[[Politico]] |access-date=April 26, 2026 }}</ref> At approximately 9:20&nbsp;p.m. EDT, security personnel began clearing out the ballroom, effectively canceling the event for the evening. Jiang later announced from the stage that Trump planned to give a briefing from the White House and that the dinner would be rescheduled within 30 days.<ref name=":2" /> The suspect reportedly told law enforcement he was trying to [[Assassination|assassinate]] officials from the [[Second presidency of Donald Trump|Trump adminstration.]]<ref name="CBS">{{Cite web |date=2026-04-26 |title=Suspect in shooting at White House Correspondents' Dinner identified as 31-year-old California man - CBS News |url=https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-allen/ |access-date=2026-04-26 |website=www.cbsnews.com |language=en-US}}</ref>
+Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the ballroom from the stage, announcing that the program would continue momentarily.<ref>{{cite web |date=April 25, 2026 |title=Trump evacuated from White House Correspondents' Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |website=[[Politico]] |access-date=April 26, 2026 }}</ref> At approximately 9:20&nbsp;p.m. EDT, security personnel began clearing out the ballroom, effectively canceling the event for the evening. Jiang later announced from the stage that Trump planned to give a briefing from the White House and that the dinner would be rescheduled within 30 days.<ref name=":2" /> Sources told ''CBS News'' that the suspect had told law enforcement he was trying to shoot officials from the [[Second presidency of Donald Trump|Trump administration.]]<ref name="CBS">{{Cite web |date=2026-04-26 |title=Suspect in shooting at White House Correspondents' Dinner identified as 31-year-old California man - CBS News |url=https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-allen/ |access-date=2026-04-26 |website=www.cbsnews.com |language=en-US}}</ref>
 
 Alternative media galas planned for the same night in DC continued unabated, including events associated with [[Substack]], [[MS NOW]], and ''[[Time (magazine)|Time]]''.<ref name=HoltermannNYT>{{cite news|first=Callie|last=Holtermann|title=D.C. media parties go on, despite news of gunfire.|url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting/dc-media-parties-go-on-despite-news-of-gunfire|date=2026-04-26|work=New York Times}}</ref> Oz Pearlman, who had been entertaining Trump at the Correspondents' Dinner in the moments before the shooting, arrived at the MS NOW event feeling "shook up" but glad that the parties were going on.<ref name=HoltermannNYT />
 
