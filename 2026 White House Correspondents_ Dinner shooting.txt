@@ -1,9 +1,9 @@
-=== Wikipedia Revision #438 ===
+=== Wikipedia Revision #439 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351216302
-Timestamp: 2026-04-26T17:35:52Z
-Editor: WP Ludicer
-Comment: /* Suspect */ nested quotation
+Revision ID: 1351216506
+Timestamp: 2026-04-26T17:37:25Z
+Editor: Rich Farmbrough
+Comment: /* U.S. Secret Service */
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -97,8 +97,8 @@ Shortly after the incident, Trump posted on [[Truth Social]]: "Quite an evening 
 
 Trump later said the venue "was not a particularly secure building" and used it as support for the existence of the [[White House State Ballroom|White House Ballroom]].<ref>{{Cite news |date=April 26, 2026 |title=Live Updates: Trump Speaks After Gunfire Near Correspondents' Dinner |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=April 26, 2026 |work=The New York Times |language=en-US |issn=0362-4331 }}</ref> He also doubted any connection of the shooter with the [[2026 Iran war]] and said it would not stop him from "winning the war in Iran".<ref>{{cite web |date=April 26, 2026 |title=Trump says shooting won't 'deter' him from Iran war |work=AFP |url=https://www.thedailystar.net/news/world/us-israel-war-iran/news/trump-says-shooting-wont-deter-him-iran-war-4160886 |access-date=April 26, 2026 }}</ref>
 
-====U.S. Secret Service====
-The U.S. Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
+====US Secret Service====
+The US Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
 
 ==== International ====
 <!-- Alphabetical order by COUNTRY -->
