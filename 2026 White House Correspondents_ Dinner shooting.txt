@@ -1,9 +1,9 @@
-=== Wikipedia Revision #272 ===
+=== Wikipedia Revision #273 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351146378
-Timestamp: 2026-04-26T05:16:35Z
-Editor: Suffusion of Yellow
-Comment: Do people not know what the word "perpetrator" means?
+Revision ID: 1351146610
+Timestamp: 2026-04-26T05:18:40Z
+Editor: Oustsync
+Comment: /* Suspect */
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -65,7 +65,7 @@ Trump remained inside the hotel in a secure area while officials assessed the si
 <!-- please see the WP:BLPCRIME discussion on the talk page before adding any information regarding a suspect or perpetrator! -->
 A suspect, later identified as 31-year old Cole Tomas Allen,<!-- Please follow WP:BLPCRIME --> was taken into custody near the magnetometer screening area, which is located outside of the banquet hall. Initial radio communications from Secret Service agents indicated the shooter was in custody. The [[Federal Bureau of Investigation|FBI]] subsequently confirmed that Allen was in custody.<ref name="nyt-live-sus-detained"/> The [[United States Secret Service]] confirmed the incident in a statement, saying it was investigating a shooting incident near the main magnetometer screening area in coordination with the [[Metropolitan Police Department of the District of Columbia|Metropolitan Police Department]].<ref name=":2">{{cite web |title=Trump rushed from White House Correspondents' Dinner after shooting incident |url=https://www.npr.org/2026/04/25/nx-s1-5799544/trump-white-house-correspondents-dinner |website=[[NPR]] |access-date=April 26, 2026}}</ref> Allen was carrying a shotgun, handgun and knives.<ref name=":3" />
 
-U.S. Attorney [[Jeanine Pirro]] stated that Allen will be preliminarily charged with "using a firearm during a crime of violence, and assault on a federal officer using a dangerous weapon".<ref name=APNewsLive>{{cite web|title=Live updates: Trump unharmed after shooting incident outside the White House correspondents' dinner|url=https://apnews.com/live/trump-shooting-correspondents-dinner|editor=Yee, Curtis|website=apnews.com|publisher=[[Associated Press]]|date=April 25, 2026|access-date=April 25, 2026}}</ref> Allen was carrying knives, a shotgun and a handgun prior to the shooting.<ref>{{Cite news |last=Salhotra |first=Pooja |date=26 April 2026 |title=California Man in Custody After Shooting at Dinner Attended by Trump |url=https://www.nytimes.com/2026/04/26/us/politics/correspondents-dinner-shooting-suspect-california-man.html |access-date=26 April 2026 |work=The New York Times |language= |issn=}}</ref>
+U.S. Attorney [[Jeanine Pirro]] stated that Allen will be preliminarily charged with "using a firearm during a crime of violence, and assault on a federal officer using a dangerous weapon".<ref name=APNewsLive>{{cite web|title=Live updates: Trump unharmed after shooting incident outside the White House correspondents' dinner|url=https://apnews.com/live/trump-shooting-correspondents-dinner|editor=Yee, Curtis|website=apnews.com|publisher=[[Associated Press]]|date=April 25, 2026|access-date=April 25, 2026}}</ref>
 
 Interim Washington, D.C., police chief Jeffery Carroll said Allen was taken to the hospital despite not being hit by gunfire and that investigators believe he was staying at the hotel as a guest.<ref name=APNewsLive/>
 
