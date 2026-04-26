@@ -1,9 +1,9 @@
-=== Wikipedia Revision #341 ===
+=== Wikipedia Revision #342 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351177753
-Timestamp: 2026-04-26T12:07:05Z
-Editor: Einsof
-Comment: /* Donald Trump */ i believe this is a stray fox news ref
+Revision ID: 1351178054
+Timestamp: 2026-04-26T12:10:57Z
+Editor: BasicWriting
+Comment: Typo.
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -110,7 +110,7 @@ Writing in ''[[El País]]'', Iker Seisdedos reckoned the shooting as the third a
 [[Category:Articles containing video clips]]
 [[Category:Attacks in Washington, D.C.]]
 [[Category:Attacks on hotels in the United States]]
-|[[Category:Failed assassination attempts in the United States]]
+[[Category:Failed assassination attempts in the United States]]
 [[Category:Non-fatal shootings]]
 [[Category:Second presidency of Donald Trump]]
 [[Category:White House Correspondents' Association]]
