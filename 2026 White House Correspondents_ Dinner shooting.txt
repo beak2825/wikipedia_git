@@ -1,9 +1,9 @@
-=== Wikipedia Revision #309 ===
+=== Wikipedia Revision #310 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351171034
-Timestamp: 2026-04-26T10:46:56Z
+Revision ID: 1351171400
+Timestamp: 2026-04-26T10:51:13Z
 Editor: Einsof
-Comment: /* Incident */ Both the AP, who wrote it, and PBS, who published it, thought it was a worthy detail to include
+Comment: /* Background */ expand with details
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -44,7 +44,7 @@ Security at the event was described by former FBI deputy director [[Andrew McCab
 
 The Associated Press also noted Trump's contentious relationship with journalists; before the dinner, five hundred journalists had signed a petition urging the WHCA to oppose Trump's "efforts to trample freedom of the press". For her part, WHCA president [[Weijia Jiang]] said, "I don't think people realize how closely we are working with the White House". Among the protesters outside the event, one held a sign saying, "Journalism is dead."<ref name=APNews1/>
 
-Forty-five years earlier, [[John Hinckley Jr.]] attempted to assassinate [[Ronald Reagan]] as he emerged from the same hotel.<ref>{{cite news |url=https://www.cbsnews.com/news/washington-hilton-history-role-presidency-white-house-correspondents-dinner/ |title=The Washington Hilton's decades-long history with D.C. politics |date=April 26, 2025 |work=CBS News }}</ref>
+Forty-five years earlier, [[John Hinckley Jr.]] tried to assassinate [[Ronald Reagan]] at the entrance to the same hotel in an attempt to impress [[Jodie Foster]].<ref>{{cite news |url=https://www.cbsnews.com/news/washington-hilton-history-role-presidency-white-house-correspondents-dinner/ |title=The Washington Hilton's decades-long history with D.C. politics |date=April 26, 2025 |work=CBS News }}</ref><ref>https://english.elpais.com/usa/2026-04-26/from-kennedy-to-reagan-and-now-for-a-third-time-trump-a-history-of-political-violence-in-the-united-states.html</ref>
 
 ==Incident==
 [[File:April 2026 White House 2026 White House Correspondents' Dinner shooting suspect entering hotel.webm|thumb|Suspect entering the hotel]]
