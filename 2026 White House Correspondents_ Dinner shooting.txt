@@ -1,9 +1,9 @@
-=== Wikipedia Revision #349 ===
+=== Wikipedia Revision #350 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351180914
-Timestamp: 2026-04-26T12:41:57Z
-Editor: Family27390
-Comment: removed [[Category:Non-fatal shootings]]; added [[Category:Non-fatal shootings in the United States]] using [[WP:HC|HotCat]]
+Revision ID: 1351180960
+Timestamp: 2026-04-26T12:42:28Z
+Editor: Randy Kryn
+Comment: uppercase 'dinner' (why would an editor lowercase a properly named direct link?)
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -33,7 +33,7 @@ Comment: removed [[Category:Non-fatal shootings]]; added [[Category:Non-fatal sh
 | motive = Under investigation
 }}
 
-On the evening of April 25, 2026, gunshots were fired near the main security screening area of the annual [[White House Correspondents' Dinner|White House Correspondents' dinner]] at the [[Washington Hilton]] hotel in [[Washington, DC]]. President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|US Secret Service]]. This was the first White House Correspondents' dinner Trump attended as a sitting president.
+On the evening of April 25, 2026, gunshots were fired near the main security screening area of the annual [[White House Correspondents' Dinner]] at the [[Washington Hilton]] hotel in [[Washington, DC]]. President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|US Secret Service]]. This was the first White House Correspondents' dinner Trump attended as a sitting president.
 
 A suspect was taken into custody near the [[magnetometer screening]] area, located outside of the banquet hall. One law enforcement officer was struck in a bullet-resistant vest and is expected to recover. No other injuries were reported.
 
