@@ -1,9 +1,9 @@
-=== Wikipedia Revision #346 ===
+=== Wikipedia Revision #347 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351178454
-Timestamp: 2026-04-26T12:15:56Z
+Revision ID: 1351179572
+Timestamp: 2026-04-26T12:28:55Z
 Editor: Einsof
-Comment: going to assume that if we choose "US" rather than "U.S." then we should choose "DC" rather than "D.C.". reads strange otherwise
+Comment: /* Reception and analysis */
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -81,7 +81,7 @@ The U.S. Secret Service issued an official statement confirming the investigatio
 
 ==Reception and analysis==
 
-Writing in ''[[El País]]'', Iker Seisdedos assesses the shooting as a third attempt on Trump's life (after the 2024 assassination attempts [[Attempted assassination of Donald Trump in Pennsylvania|in Pennsylvania]] and [[Attempted assassination of Donald Trump in Florida|in Florida]]) and took it as "another sign of the increasingly tense atmosphere in the United States", framed against a backdrop of far-right [[American militia movement|armed militias]] and a sequence of attacks or plots against other politically freighted figures, including [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], [[Charlie Kirk]], and [[January 6 attack|both houses of Congress writ large]].<ref name=SeisdedosPaís /> [[Luke Broadwater]], White House correspondent for the ''[[The New York Times|New York Times]]'', saw many of the same elements involved.<ref>{{cite news|last=Broadwater|first=Luke|url=https://www.nytimes.com/2026/04/26/us/politics/trump-gunman-security-violence.html|title=Again, a Gunman Got Perilously Close to Trump|work=New York Times|date=2026-04-26}}</ref>
+Writing in ''[[El País]]'', Iker Seisdedos assessed the shooting as a third attempt on Trump's life (after the 2024 assassination attempts [[Attempted assassination of Donald Trump in Pennsylvania|in Pennsylvania]] and [[Attempted assassination of Donald Trump in Florida|in Florida]]) and took it as "another sign of the increasingly tense atmosphere in the United States", framed against a backdrop of far-right [[American militia movement|armed militias]] and a sequence of attacks or plots against other politically freighted figures, including [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], [[Charlie Kirk]], and [[January 6 attack|both houses of Congress writ large]].<ref name=SeisdedosPaís /> [[Luke Broadwater]], White House correspondent for the ''[[The New York Times|New York Times]]'', saw many of the same elements involved.<ref>{{cite news|last=Broadwater|first=Luke|url=https://www.nytimes.com/2026/04/26/us/politics/trump-gunman-security-violence.html|title=Again, a Gunman Got Perilously Close to Trump|work=New York Times|date=2026-04-26}}</ref>
 
 ==See also==
 {{portal|Washington, DC}}
