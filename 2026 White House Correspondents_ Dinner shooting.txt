@@ -1,7 +1,7 @@
-=== Wikipedia Revision #540 ===
+=== Wikipedia Revision #541 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351262346
-Timestamp: 2026-04-26T23:23:36Z
+Revision ID: 1351262414
+Timestamp: 2026-04-26T23:24:12Z
 Editor: ImVeryStupid
 Comment: 
 ======================================================================
@@ -138,6 +138,7 @@ The main reported false narratives are:
 == External links ==
 * [https://www.c-span.org/event/public-affairs-event/white-house-correspondents-dinner/442315 White House Correspondents' Dinner, April 25, 2026], [[C-SPAN]]
 
+[[Category:2026 in California|White House Correspondents' dinner shooting]]
 [[Category:2026 in Washington, D.C.|White House Correspondents' dinner shooting]]
 [[Category:April 2026 crimes in the United States]]
 [[Category:Articles containing video clips]]
