@@ -1,9 +1,9 @@
-=== Wikipedia Revision #281 ===
+=== Wikipedia Revision #282 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351152180
-Timestamp: 2026-04-26T06:29:06Z
-Editor: Heroeswithmetaphors
-Comment: /* US Secret Service */  link
+Revision ID: 1351153805
+Timestamp: 2026-04-26T06:51:38Z
+Editor: Celjski Grad
+Comment: Shooting was not at the Watergate
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -20,7 +20,7 @@ Comment: /* US Secret Service */  link
 | time = 8:40 p.m.
 | timezone = EDT
 | location = [[Washington Hilton]]<br />[[Washington, D.C.]], US
-| coordinates = {{coord|38|53|52|N|77|03|18|W|display=inline,title}}
+| coordinates = {{coord|38.9161|N|77.0454|W|display=inline,title}}
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
 | weapons = * [[Shotgun]]
 * [[Handgun]]
@@ -30,7 +30,7 @@ Comment: /* US Secret Service */  link
 | accused = <!-- Do NOT add a name until there is a conviction -->
 | perpetrator = <!-- Do NOT add a name until there is a conviction -->
 | type = Shooting
-| motive = Under investigation 
+| motive = Under investigation
 }}
 
 On the evening of April 25, 2026, gunshots were fired near the main security screening area of the annual [[White House Correspondents' Dinner|White House Correspondents' dinner]] at the [[Washington Hilton]] hotel in [[Washington, D.C.]] President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|US Secret Service]]. This was the first White House Correspondents' dinner Trump attended as a sitting president.
