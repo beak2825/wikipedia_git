@@ -1,9 +1,9 @@
-=== Wikipedia Revision #306 ===
+=== Wikipedia Revision #307 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351166796
-Timestamp: 2026-04-26T09:55:27Z
-Editor: BasicWriting
-Comment: /* Aftermath */ Hyperlink added.
+Revision ID: 1351167339
+Timestamp: 2026-04-26T10:02:49Z
+Editor: Professor Penguino
+Comment: copyedit - "or" to "and"
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -85,7 +85,7 @@ Trump later said the venue "was not a particularly secure building" and used it 
 The [[US Secret Service]] issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
 
 ==== International ====
-World leaders, among them [[Mark Carney]] of [[Canada]], [[Claudia Sheinbaum]] of [[Mexico]], [[Anthony Albanese]] of [[Australia]], [[Benjamin Netanyahu]] of [[Israel]], [[Narendra Modi]] of [[India]], [[Shehbaz Sharif]] of [[Pakistan]], [[Luis Abinader]] of the [[Dominican Republic]] or [[Lai Ching-te]] of the [[Taiwan|Republic of China]] condemned the shooting as an act of [[political violence]], while also expressing relief that all attendees were safe.<ref>{{Cite news |last=Smee |first=Ben |date=April 26, 2026 |title='Violence must never be the way': world leaders react to Washington shooting at Trump event |url=https://www.theguardian.com/us-news/2026/apr/26/violence-must-never-be-the-way-world-leaders-react-to-washington-shooting-at-trump-event |access-date=April 26, 2026 |work=[[The Guardian]] |language=en-GB |issn=0261-3077}}</ref><ref>{{cite news |title=Israel, world leaders voice support for Trump after White House dinner shooting |url=https://www.jpost.com/international/article-894130 |access-date=26 April 2026 |work=[[The Jerusalem Post]] |date=26 April 2026}}</ref>
+World leaders, among them [[Mark Carney]] of [[Canada]], [[Claudia Sheinbaum]] of [[Mexico]], [[Anthony Albanese]] of [[Australia]], [[Benjamin Netanyahu]] of [[Israel]], [[Narendra Modi]] of [[India]], [[Shehbaz Sharif]] of [[Pakistan]], [[Luis Abinader]] of the [[Dominican Republic]], and [[Lai Ching-te]] of the [[Taiwan|Republic of China]] condemned the shooting as an act of [[political violence]], while also expressing relief that all attendees were safe.<ref>{{Cite news |last=Smee |first=Ben |date=April 26, 2026 |title='Violence must never be the way': world leaders react to Washington shooting at Trump event |url=https://www.theguardian.com/us-news/2026/apr/26/violence-must-never-be-the-way-world-leaders-react-to-washington-shooting-at-trump-event |access-date=April 26, 2026 |work=[[The Guardian]] |language=en-GB |issn=0261-3077}}</ref><ref>{{cite news |title=Israel, world leaders voice support for Trump after White House dinner shooting |url=https://www.jpost.com/international/article-894130 |access-date=26 April 2026 |work=[[The Jerusalem Post]] |date=26 April 2026}}</ref>
 
 ==See also==
 {{portal|Washington, D.C.}}
