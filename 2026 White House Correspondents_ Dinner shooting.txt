@@ -1,9 +1,9 @@
-=== Wikipedia Revision #312 ===
+=== Wikipedia Revision #313 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351171885
-Timestamp: 2026-04-26T10:56:56Z
+Revision ID: 1351172360
+Timestamp: 2026-04-26T11:03:03Z
 Editor: Einsof
-Comment: analysis is starting to come in
+Comment: /* Reception and analysis */
 ======================================================================
 
 {{Short description|Firing of gunshots in Washington, D.C.}}
@@ -89,7 +89,7 @@ World leaders, among them [[Mark Carney]] of [[Canada]], [[Claudia Sheinbaum]] o
 
 ==Reception and analysis==
 
-Writing in ''[[El País]]'', Iker Seisdedos reckoned the shooting as the third attempt on Trump's life and marked it as "another sign of the increasingly tense atmosphere in the United States".<ref name=SeisdedosPaís />
+Writing in ''[[El País]]'', Iker Seisdedos reckoned the shooting as the third attempt on Trump's life and took it as "another sign of the increasingly tense atmosphere in the United States", framed against a backdrop of far-right [[American militia movement|armed militias]] and a sequence of attacks or plots against other politically freighted figures, including [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], and [[Charlie Kirk]].<ref name=SeisdedosPaís />
 
 ==See also==
 {{portal|Washington, D.C.}}
