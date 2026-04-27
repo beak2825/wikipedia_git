@@ -1,9 +1,9 @@
-=== Wikipedia Revision #597 ===
+=== Wikipedia Revision #598 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351305158
-Timestamp: 2026-04-27T04:42:08Z
-Editor: AGiantPulsatingMindisaTerribleThingtoWaste
-Comment: /* Suspect */
+Revision ID: 1351305347
+Timestamp: 2026-04-27T04:43:21Z
+Editor: Pachu Kannan
+Comment: /* Responses */Former American President Barack Obama condemned the assassination attempt against President Trump.
 ======================================================================
 
 {{Short description|Incident at political–media gala in USA}}
@@ -106,7 +106,7 @@ Shortly after the incident, Trump posted on [[Truth Social]]: "Quite an evening 
 
 Trump later said the venue "was not a particularly secure building" and used it as support for the existence of the [[White House State Ballroom|White House Ballroom]].<ref>{{Cite news |date=April 26, 2026 |title=Live Updates: Trump Speaks After Gunfire Near Correspondents' Dinner |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=April 26, 2026 |work=The New York Times |language=en-US |issn=0362-4331 }}</ref> He also doubted any connection of the shooter with the [[2026 Iran war]] and said it would not stop him from "winning the war in Iran".<ref>{{cite web |date=April 26, 2026 |title=Trump says shooting won't 'deter' him from Iran war |work=[[The Daily Star (Bangladesh)|The Daily Star]] |url=https://www.thedailystar.net/news/world/us-israel-war-iran/news/trump-says-shooting-wont-deter-him-iran-war-4160886 |access-date=April 26, 2026 |agency=[[Agence France-Presse]]}}</ref>
 
-[[Norah O'Donnell]] interviewed Trump the following day. When she read to him the manifesto's denunciation of "a pedophile, rapist, and traitor", Trump exclaimed, "Yeah, he did write that. I’m not a rapist. I didn’t rape anybody", prompting O'Donnell to ask, "Oh, do you think he was referring to you?"<ref>{{cite news|url=https://www.politico.com/news/2026/04/26/trump-odonnell-60-minutes-manifesto-00892550|title=Trump lashes out at '60 Minutes' anchor for reading alleged gunman’s manifesto}}</ref> Former American President [[Barack Obama]] condemned the assassination attempt against President Trump.<ref>{{Cite web |date=2026-04-27 |title=Obama denounces shooting at Trump gala dinner |url=https://gulfnews.com/world/americas/obama-denounces-shooting-at-trump-gala-dinner-1.500520096 |access-date=2026-04-26 |agency=[[Agence France Presse]] |publisher=Gulf News |language=en-US}}</ref>
+[[Norah O'Donnell]] interviewed Trump the following day. When she read to him the manifesto's denunciation of "a pedophile, rapist, and traitor", Trump exclaimed, "Yeah, he did write that. I’m not a rapist. I didn’t rape anybody", prompting O'Donnell to ask, "Oh, do you think he was referring to you?"<ref>{{cite news|url=https://www.politico.com/news/2026/04/26/trump-odonnell-60-minutes-manifesto-00892550|title=Trump lashes out at '60 Minutes' anchor for reading alleged gunman’s manifesto}}</ref> Former American President Barack Obama condemned the assassination attempt against President Trump.<ref>{{Cite web |date=2026-04-26 |title=Obama denounces shooting at Trump gala dinner |url=https://gulfnews.com/world/americas/obama-denounces-shooting-at-trump-gala-dinner-1.500520096 |access-date=2026-04-27 |agency=Agence France Presse |publisher=Gulf News |language=en-US}}</ref>
 
 === US Secret Service ===
 The US Secret Service issued an official statement confirming the investigation and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
