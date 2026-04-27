@@ -1,9 +1,9 @@
-=== Wikipedia Revision #603 ===
+=== Wikipedia Revision #604 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351310516
-Timestamp: 2026-04-27T05:24:51Z
-Editor: Stately2
-Comment: /* Aftermath */ coordination
+Revision ID: 1351310958
+Timestamp: 2026-04-27T05:29:22Z
+Editor: Y2kcrazyjoker4
+Comment: /* See also */Not sure how this is relevant
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -127,7 +127,6 @@ The main reported false narratives are:
 * [[2026 in Washington, D.C.]]
 * [[2025 shootings of Minnesota legislators]]
 * [[Attempted assassination of Ronald Reagan]], occurred at the same hotel
-* [[Congressional baseball shooting]]
 * [[Security incidents involving Donald Trump]]
 
 ==References==
