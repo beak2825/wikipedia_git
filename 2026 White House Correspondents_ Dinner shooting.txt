@@ -1,9 +1,9 @@
-=== Wikipedia Revision #697 ===
+=== Wikipedia Revision #698 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351405101
-Timestamp: 2026-04-27T19:00:27Z
-Editor: The Midnite Wolf
-Comment: added [[Category:Security incidents involving Donald Trump]] using [[WP:HC|HotCat]]
+Revision ID: 1351405146
+Timestamp: 2026-04-27T19:00:45Z
+Editor: AGiantPulsatingMindisaTerribleThingtoWaste
+Comment: /* Suspect */ Sizing photos.
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -70,7 +70,7 @@ A suspect<!-- Please follow WP:BLPCRIME --> was arrested near the screening area
 | caption1          = Cole Tomas Allen's driver's license photo
 | image2            = April 2026 WH correspondents suspect 02.jpg
 | caption2          = Shortly after the shooting, President [[Donald Trump]] posted a photo on [[Truth Social]] of the arrest of Cole Tomas Allen.
-| total_width       = 180
+| total_width       = 270
 | direction         = vertical
 }}
 
