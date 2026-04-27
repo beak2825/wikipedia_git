@@ -1,9 +1,9 @@
-=== Wikipedia Revision #630 ===
+=== Wikipedia Revision #631 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351355053
-Timestamp: 2026-04-27T12:31:32Z
+Revision ID: 1351355375
+Timestamp: 2026-04-27T12:33:32Z
 Editor: Einsof
-Comment: /* top */ quote manifesto per body. it is then even more obvious about the nature of the investigation, and we don't need to state it here.
+Comment: /* top */ just call it a manifesto
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -34,7 +34,7 @@ Comment: /* top */ quote manifesto per body. it is then even more obvious about 
 
 On the evening of April 25, 2026, gunshots were fired near the main security screening area for the annual [[White House Correspondents' Dinner]] at the [[Washington Hilton]] in Washington, D.C. President [[Donald Trump]], First Lady [[Melania Trump]], Vice President [[JD Vance]], and members of the [[Cabinet of the United States|Cabinet]] were evacuated by the [[United States Secret Service|Secret Service]]. It was the first White House Correspondents' Dinner that Trump had attended as a sitting president.<ref name="Reuters-manifesto">{{cite news |last1=Erickson |first1=Bo |last2=Hunnicutt |first2=Trevor |title=Suspect in White House press dinner shooting wrote anti-Christian manifesto, Trump says |url=https://www.reuters.com/world/us/trump-was-likely-target-shooting-white-house-correspondents-dinner-us-official-2026-04-26/ |work=Reuters |date=2026-04-26 |access-date=2026-04-26}}</ref>
 
-Law enforcement officials identified the suspect as Cole Tomas Allen, who was arrested near the screening area outside the banquet hall. One officer was struck in a bullet-resistant vest and is expected to recover; no other injuries were reported.<ref name="AP-writings">{{cite news |last1=Tucker |first1=Eric |last2=Durkin Richer |first2=Alanna |last3=Balsamo |first3=Michael |title=DC gala shooting suspect aired grievances against Trump in writings to family |url=https://apnews.com/article/white-house-correspondents-dinner-trump-gunman-3cd1911ecc8a4f7d208ba5eb071fc715 |work=Associated Press |date=2026-04-26 |access-date=2026-04-26}}</ref> Officials said writings attributed to Allen criticized Trump administration policies, referred to himself as the "Friendly Federal Assassin", and suggested that he intended to target people connected to the administration, writing "I am no longer willing to permit a pedophile, rapist, and traitor to coat my hands with his crimes".<ref name="Reuters-manifesto" /><ref name="AP-writings" />
+Law enforcement officials identified the suspect as Cole Tomas Allen, who was arrested near the screening area outside the banquet hall. One officer was struck in a bullet-resistant vest and is expected to recover; no other injuries were reported.<ref name="AP-writings">{{cite news |last1=Tucker |first1=Eric |last2=Durkin Richer |first2=Alanna |last3=Balsamo |first3=Michael |title=DC gala shooting suspect aired grievances against Trump in writings to family |url=https://apnews.com/article/white-house-correspondents-dinner-trump-gunman-3cd1911ecc8a4f7d208ba5eb071fc715 |work=Associated Press |date=2026-04-26 |access-date=2026-04-26}}</ref> A manifesto that officials attributed to Allen criticized Trump administration policies, referred to himself as the "Friendly Federal Assassin", and suggested that he intended to target people connected to the administration, writing "I am no longer willing to permit a pedophile, rapist, and traitor to coat my hands with his crimes".<ref name="Reuters-manifesto" /><ref name="AP-writings" />
 
 Journalists and commentators discussed the shooting in the context of recent [[political violence in the United States]], including previous assassination attempts against Trump and threats or attacks involving other public officials and political figures.<ref name="Reuters-manifesto" />
 
