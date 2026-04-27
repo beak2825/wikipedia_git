@@ -1,9 +1,9 @@
-=== Wikipedia Revision #726 ===
+=== Wikipedia Revision #727 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351422027
-Timestamp: 2026-04-27T21:05:07Z
-Editor: VLWABC
-Comment: /* External links */
+Revision ID: 1351422090
+Timestamp: 2026-04-27T21:05:31Z
+Editor: Natg 19
+Comment: dup ref
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -50,7 +50,7 @@ Former FBI deputy director [[Andrew McCabe]] said that security at the event was
 
 The Associated Press also noted Trump's contentious relationship with journalists; before the dinner, five hundred journalists had signed a petition urging the WHCA to oppose Trump's "efforts to trample freedom of the press". For her part, WHCA president [[Weijia Jiang]] said, "I don't think people realize how closely we are working with the White House". Among the protesters outside the event, one held a sign saying, "Journalism is dead."<ref name=APNews1 /> In 1981, [[John Hinckley Jr.]] [[Attempted assassination of Ronald Reagan|attempted]] to assassinate [[Ronald Reagan]] at the entrance to the same hotel.<ref>{{cite news |url=https://www.cbsnews.com/news/washington-hilton-history-role-presidency-white-house-correspondents-dinner/ |title=The Washington Hilton's decades-long history with D.C. politics |date=April 26, 2025 |work=[[CBS News]] |access-date=April 26, 2025|last=Garrett|first=Major|author-link=Major Garrett}}</ref><ref name="SeisdedosPaís">{{cite news|url=https://english.elpais.com/usa/2026-04-26/from-kennedy-to-reagan-and-now-for-a-third-time-trump-a-history-of-political-violence-in-the-united-states.html|first=Iker|last=Seisdedos|work=[[El País]]|date=April 26, 2026|title=From Kennedy to Reagan and now, for a third time, Trump: A history of political violence in the United States|access-date=April 26, 2025}}</ref>
 
-White House press secretary [[Karoline Leavitt]] said that a discussion about the line of succession took place before the dinner but that there were several members of the Cabinet not in attendance, so no specific [[designated survivor]] was needed. <ref name="Reuters1">{{Cite web |last=Bogage |first=Jacob |date=April 27, 2026 |title=Designated survivor discussions took place prior to press dinner, White House says |url=https://www.reuters.com/world/us/designated-survivor-discussions-took-place-prior-press-dinner-white-house-says-2026-04-27/ |website=Reuters}}</ref>
+White House press secretary [[Karoline Leavitt]] said that a discussion about the line of succession took place before the dinner but that there were several members of the Cabinet not in attendance, so no specific [[designated survivor]] was needed. <ref name="Reuters1"/>
 
 ==Incident==
 
