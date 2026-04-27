@@ -1,9 +1,9 @@
-=== Wikipedia Revision #616 ===
+=== Wikipedia Revision #617 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351326054
-Timestamp: 2026-04-27T07:59:25Z
-Editor: Maxeto0910
-Comment: period after sentence
+Revision ID: 1351327032
+Timestamp: 2026-04-27T08:10:46Z
+Editor: WWGB
+Comment: /* State visit by Charles III to the United States */ MOSDATE
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -96,7 +96,7 @@ Other media galas planned for the same night in Washington, D.C., continued unab
 
 === State visit by Charles III to the United States ===
 {{Main|State visit by Charles III to the United States}}
-[[Charles III|King Charles III]] and [[Queen Camilla]] are expected to make a state visit to the United States between the 27th and 30th of April, which includes meeting both Trump and Melania. After the shooting, [[Buckingham Palace]] announced that the state visit will still go on as planned, but that the shooting incident has resulted in increased security, though specifics have not been publicly announced.<ref>{{Cite web |date=2026-04-26 |title=King's US visit will go ahead as planned, Buckingham Palace says |url=https://www.bbc.co.uk/news/articles/cz0e0rn179eo |access-date=2026-04-26 |website=[[BBC News]] |language=en-GB}}</ref><ref>{{Cite web |last=Ship |first=Chris |date=26 April 2026 |title=Review of security underway ahead of King's already high-stakes visit to USA |url=https://www.itv.com/news/2026-04-26/review-of-security-underway-ahead-of-the-kings-high-stakes-visit-to-us |access-date=26 April 2026 |website=[[ITV News]]}}</ref>
+[[Charles III|King Charles III]] and [[Queen Camilla]] are expected to make a state visit to the United States between April 27 and 30, which includes meeting both Trump and Melania. After the shooting, [[Buckingham Palace]] announced that the state visit will go on as planned, but that the shooting incident has resulted in increased security, though specifics have not been announced.<ref>{{Cite web |date=2026-04-26 |title=King's US visit will go ahead as planned, Buckingham Palace says |url=https://www.bbc.co.uk/news/articles/cz0e0rn179eo |access-date=2026-04-26 |website=[[BBC News]] |language=en-GB}}</ref><ref>{{Cite web |last=Ship |first=Chris |date=26 April 2026 |title=Review of security underway ahead of King's already high-stakes visit to USA |url=https://www.itv.com/news/2026-04-26/review-of-security-underway-ahead-of-the-kings-high-stakes-visit-to-us |access-date=26 April 2026 |website=[[ITV News]]}}</ref>
 
 == Responses ==
 Shortly after the incident, Trump posted on [[Truth Social]]: "Quite an evening in D.C. Secret Service and Law Enforcement did a fantastic job. They acted quickly and bravely. The shooter has been apprehended, and I have recommended that we 'LET THE SHOW GO ON' but will entirely be guided by Law Enforcement."<ref>{{cite magazine |title=Trump Rushed Off Stage After Shots Fired at White House Correspondents Dinner |url=https://time.com/article/2026/04/25/trump-rushed-off-stage-after-shots-fired-at-white-house-correspondents-dinner/ |magazine=[[Time (magazine)|Time]] |access-date=April 26, 2026 |last=Hall|first=Richard|date=2026-04-26}}</ref> In a subsequent post, Trump wrote that law enforcement had requested all attendees leave and confirmed that the first lady, vice president, and all Cabinet members were "in perfect condition." He also stated the event would be rescheduled within 30 days and later held a press conference from the [[James S. Brady Press Briefing Room|White House Briefing Room]].<ref>{{cite web |title=Trump to hold press conference after shooting at White House Correspondents' Dinner |url=https://www.cnbc.com/2026/04/25/trump-gunshots-white-house-correspondents-dinner.html |website=[[CNBC]] |access-date=April 26, 2026 |date=2026-04-25|last=Breuninger|first=Kevin}}</ref><ref>{{cite news |last1=Binkley |first1=Collin |last2=Durkin Richer |first2=Alana |last3=Bauder |first3=David |title=WATCH: Trump holds press conference after shooting at White House Correspondents' Dinner |url=https://www.pbs.org/newshour/nation/watch-live-trump-holds-press-conference-after-shooting-at-white-house-correspondents-dinner |access-date=26 April 2026 |work=PBS News |date=25 April 2026 |language=en-us |archive-date=April 26, 2026 |archive-url=https://web.archive.org/web/20260426021539/https://www.pbs.org/newshour/nation/watch-live-trump-holds-press-conference-after-shooting-at-white-house-correspondents-dinner |url-status=live |location=Washington}}</ref>
