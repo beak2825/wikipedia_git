@@ -1,9 +1,9 @@
-=== Wikipedia Revision #746 ===
+=== Wikipedia Revision #747 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351427557
-Timestamp: 2026-04-27T21:46:10Z
-Editor: ImVeryStupid
-Comment: /* Suspect */
+Revision ID: 1351428056
+Timestamp: 2026-04-27T21:50:26Z
+Editor: MrsKoma
+Comment: 
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -144,6 +144,7 @@ The main reported false narratives are:
 [[Category:Attacks in Washington, D.C.]]
 [[Category:Conspiracy theories in the United States]]
 [[Category:Attacks on hotels in the United States]]
+[[Category:Failed assassination attempts in the United States]]
 [[Category:Non-fatal shootings in the United States]]
 [[Category:Political violence in the United States]]
 [[Category:Second presidency of Donald Trump]]
