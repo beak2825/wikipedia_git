@@ -1,9 +1,9 @@
-=== Wikipedia Revision #723 ===
+=== Wikipedia Revision #724 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351421285
-Timestamp: 2026-04-27T20:59:38Z
-Editor: Maykiwi
-Comment: /* Analysis and conspiracy theories */ Added a source.
+Revision ID: 1351421922
+Timestamp: 2026-04-27T21:04:23Z
+Editor: VLWABC
+Comment: THE STAGED STUFF GOING ON IS A LOT
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -148,6 +148,7 @@ Media and fact checkers reported that [[conspiracy theories]] and unsupported cl
 [[Category:April 2026 crimes in the United States]]
 [[Category:Articles containing video clips]]
 [[Category:Attacks in Washington, D.C.]]
+[[Category:Conspiracy theories in the United States]]
 [[Category:Attacks on hotels in the United States]]
 [[Category:Non-fatal shootings in the United States]]
 [[Category:Political violence in the United States]]
@@ -155,3 +156,5 @@ Media and fact checkers reported that [[conspiracy theories]] and unsupported cl
 [[Category:Torrance, California]]
 [[Category:White House Correspondents' Association]]
 [[Category:Security incidents involving Donald Trump]]
+[[category:Melania Trump]]
+[[category:JD Vance]]
