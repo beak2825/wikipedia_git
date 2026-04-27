@@ -1,9 +1,9 @@
-=== Wikipedia Revision #719 ===
+=== Wikipedia Revision #720 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351418037
-Timestamp: 2026-04-27T20:32:52Z
+Revision ID: 1351418124
+Timestamp: 2026-04-27T20:33:34Z
 Editor: Mikewem
-Comment: /* Responses */Not exactly a “response”. I’ll move the Leavitt thing to (I guess) Background
+Comment: /* Background */Moved
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -49,6 +49,8 @@ The [[White House Correspondents' Association]] (WHCA) holds an annual dinner in
 Former FBI deputy director [[Andrew McCabe]] said that security at the event was "almost on the level of a national security event," given the concentration of senior government officials in one location despite the fact the highest security level was not invoked for the event. He said that a likely massive coordination between the Secret Service and partner agencies had been organized in advance.<ref name=":1" /> The [[Associated Press]] noted that the lobby of the Washington Hilton regularly remains open to other guests during the dinner, and that security and screening is typically located closer to the ballroom itself.<ref name="APNews1">{{cite news |title=Trump unharmed after shooting incident at White House correspondents' dinner |url=https://apnews.com/article/white-house-correspondents-dinner-trump-first-amendment-a0a2446832e8596e66c6fccb8426c8aa |last1=Kim |last2=Madhani |last3=Binkley |last4=Richer |last5=Bauder |work=[[Associated Press]] |date=April 25, 2026 |access-date=April 25, 2026 |first1=Seung Min |first2=Aamer |first3=Collin |first4=Alanna Durkin |first5=David}}</ref>
 
 The Associated Press also noted Trump's contentious relationship with journalists; before the dinner, five hundred journalists had signed a petition urging the WHCA to oppose Trump's "efforts to trample freedom of the press". For her part, WHCA president [[Weijia Jiang]] said, "I don't think people realize how closely we are working with the White House". Among the protesters outside the event, one held a sign saying, "Journalism is dead."<ref name=APNews1 /> In 1981, [[John Hinckley Jr.]] [[Attempted assassination of Ronald Reagan|attempted]] to assassinate [[Ronald Reagan]] at the entrance to the same hotel.<ref>{{cite news |url=https://www.cbsnews.com/news/washington-hilton-history-role-presidency-white-house-correspondents-dinner/ |title=The Washington Hilton's decades-long history with D.C. politics |date=April 26, 2025 |work=[[CBS News]] |access-date=April 26, 2025|last=Garrett|first=Major|author-link=Major Garrett}}</ref><ref name="SeisdedosPaís">{{cite news|url=https://english.elpais.com/usa/2026-04-26/from-kennedy-to-reagan-and-now-for-a-third-time-trump-a-history-of-political-violence-in-the-united-states.html|first=Iker|last=Seisdedos|work=[[El País]]|date=April 26, 2026|title=From Kennedy to Reagan and now, for a third time, Trump: A history of political violence in the United States|access-date=April 26, 2025}}</ref>
+
+White House press secretary [[Karoline Leavitt]] said that a discussion about the line of succession took place before the dinner but that there were several members of the Cabinet not in attendance, so no specific [[designated survivor]] was needed. <ref name="Reuters1">{{Cite web |last=Bogage |first=Jacob |date=April 27, 2026 |title=Designated survivor discussions took place prior to press dinner, White House says |url=https://www.reuters.com/world/us/designated-survivor-discussions-took-place-prior-press-dinner-white-house-says-2026-04-27/ |url-status=live |website=Reuters}}</ref>
 
 ==Incident==
 
