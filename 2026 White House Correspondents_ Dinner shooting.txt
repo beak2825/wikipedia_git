@@ -1,15 +1,15 @@
-=== Wikipedia Revision #809 ===
+=== Wikipedia Revision #810 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351441109
-Timestamp: 2026-04-28T00:01:10Z
-Editor: AnthonyTheGuy
-Comment: Added link
+Revision ID: 1351441926
+Timestamp: 2026-04-28T00:06:35Z
+Editor: RMCD bot
+Comment: Sync modified notice of move discussion on [[Talk:2026 White House Correspondents' Dinner shooting#Requested move 27 April 2026|Talk:2026 White House Correspondents' Dinner shooting]]
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
 {{pp-extended|small=yes}}
 {{Use American English|date=April 2026}}
-{{Use mdy dates|date=April 2026}}{{Requested move notice|Attempted assassination of Donald Trump in Washington, D.C.|Talk:2026 White House Correspondents' Dinner shooting#Requested move 27 April 2026}}
+{{Use mdy dates|date=April 2026}}{{Requested move notice|1=Attempted assassination of Donald Trump in Washington, D.C.|2=Talk:2026 White House Correspondents' Dinner shooting#Requested move 27 April 2026}}
 {{Infobox civilian attack
 | title = 2026 White House Correspondents' Dinner shooting
 | image = File:Hilton Washington - view from T Street.JPG
