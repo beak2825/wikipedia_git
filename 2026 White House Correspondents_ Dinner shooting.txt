@@ -1,9 +1,9 @@
-=== Wikipedia Revision #696 ===
+=== Wikipedia Revision #697 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351405090
-Timestamp: 2026-04-27T19:00:23Z
-Editor: Maxeto0910
-Comment: 
+Revision ID: 1351405101
+Timestamp: 2026-04-27T19:00:27Z
+Editor: The Midnite Wolf
+Comment: added [[Category:Security incidents involving Donald Trump]] using [[WP:HC|HotCat]]
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -147,3 +147,4 @@ Media and fact checkers reported that [[conspiracy theories]] and unsupported cl
 [[Category:Second presidency of Donald Trump]]
 [[Category:Torrance, California]]
 [[Category:White House Correspondents' Association]]
+[[Category:Security incidents involving Donald Trump]]
