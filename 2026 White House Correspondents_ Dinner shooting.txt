@@ -1,9 +1,9 @@
-=== Wikipedia Revision #733 ===
+=== Wikipedia Revision #734 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351423257
-Timestamp: 2026-04-27T21:14:31Z
+Revision ID: 1351423312
+Timestamp: 2026-04-27T21:14:51Z
 Editor: VLWABC
-Comment: He was there
+Comment: /* External links */
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -156,6 +156,7 @@ Media and fact checkers reported that [[conspiracy theories]] and unsupported cl
 [[Category:Torrance, California]]
 [[Category:White House Correspondents' Association]]
 [[Category:Security incidents involving Donald Trump]]
+[[category:Pete Hegseth]]
 [[category:Robert F. Kennedy Jr.]]
 [[category:Marco Rubio]]
 [[category:Melania Trump]]
