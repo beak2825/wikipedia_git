@@ -1,9 +1,9 @@
-=== Wikipedia Revision #626 ===
+=== Wikipedia Revision #627 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351343716
-Timestamp: 2026-04-27T10:54:48Z
-Editor: Novem Linguae
-Comment: /* Suspect */ not sure what a tutoring teacher is. odd term. change to tutor
+Revision ID: 1351345918
+Timestamp: 2026-04-27T11:15:18Z
+Editor: Family27390
+Comment: removed [[Category:Attacks in Washington, D.C.]]; added [[Category:Attacks on buildings and structures in Washington, D.C.]] using [[WP:HC|HotCat]]
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -139,7 +139,7 @@ Media and fact checkers reported that [[conspiracy theories]] and unsupported cl
 [[Category:2026 in Washington, D.C.|White House Correspondents' dinner shooting]]
 [[Category:April 2026 crimes in the United States]]
 [[Category:Articles containing video clips]]
-[[Category:Attacks in Washington, D.C.]]
+[[Category:Attacks on buildings and structures in Washington, D.C.]]
 [[Category:Attacks on hotels in the United States]]
 [[Category:Non-fatal shootings in the United States]]
 [[Category:Political violence in the United States]]
