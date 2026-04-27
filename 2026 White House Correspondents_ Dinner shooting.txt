@@ -1,9 +1,9 @@
-=== Wikipedia Revision #824 ===
+=== Wikipedia Revision #825 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351456231
-Timestamp: 2026-04-28T02:09:54Z
-Editor: Another Believer
-Comment: /* See also */ order
+Revision ID: 1351464185
+Timestamp: 2026-04-28T03:08:39Z
+Editor: WWGB
+Comment: /* Suspect */ once charged, a suspect becomes the accused
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -67,7 +67,7 @@ Trump, who had been seated at the head table on the stage as [[Oz Pearlman]] per
 
 Trump remained inside the hotel in a secure area while officials assessed the situation. He departed the Washington Hilton for the White House at approximately 9:45&nbsp;p.m. EDT after law enforcement requested that all attendees leave the venue.<ref name="nyt-live-sus-detained">{{cite news |title=Suspect Detained After Gunfire at Dinner Attended by Trump |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=April 26, 2026 |work=[[The New York Times]] |date=April 25, 2026}}</ref> Among the attendees, [[Charlie Kirk]]'s widow, [[Erika Kirk|Erika]], was escorted away in tears.<ref>{{cite news |url=https://bbc.com/news/live/c1je28p42ret?post=asset%3Ad293cd7d-e89a-4253-b4e5-bc71559b0d12#post |title=White House Correspondents' Association board member describes scene |date=April 25, 2026 |access-date=April 25, 2026 |work=[[BBC News]]}}</ref>
 
-==Suspect==
+==Accused==
 A suspect<!-- Please follow WP:BLPCRIME --> was arrested near the screening area outside of the banquet hall.<ref name="nyt-live-sus-detained" /> The [[United States Secret Service]] confirmed the incident in a statement, saying it was investigating a shooting incident near the main [[Metal detector|magnetometer]] screening area in coordination with the [[Metropolitan Police Department of the District of Columbia|Metropolitan Police Department]].<ref name=":2">{{cite news |last1=McDaniel |first1=Eric |title=Trump rushed from White House Correspondents' Dinner after shooting incident |url=https://www.npr.org/2026/04/25/nx-s1-5799544/trump-white-house-correspondents-dinner |work=[[NPR]] |access-date=April 26, 2026}}</ref> The suspect was carrying a shotgun, handgun and knives.<ref name=":3" /> <ref name="CBS" /> Interim Washington, D.C., police chief Jeffery Carroll said the suspect was taken to the hospital for a single knee injury despite not being hit by gunfire and that investigators believe he was staying at the hotel as a guest.<ref name="APNewsLive" />
 
 [[File:April 2026 WH correspondents suspect 01.jpg|thumb|Shortly after the shooting, President [[Donald Trump]] posted a photo on [[Truth Social]] of the arrest of Cole Tomas Allen.]]
