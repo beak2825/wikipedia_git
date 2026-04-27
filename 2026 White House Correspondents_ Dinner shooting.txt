@@ -1,9 +1,9 @@
-=== Wikipedia Revision #779 ===
+=== Wikipedia Revision #780 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351432603
-Timestamp: 2026-04-27T22:34:09Z
-Editor: ImVeryStupid
-Comment: 
+Revision ID: 1351432659
+Timestamp: 2026-04-27T22:34:44Z
+Editor: Kencf0618
+Comment: /* See also */ External links; affadavit
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -119,11 +119,15 @@ The main reported false narratives are:
 * An account on Twitter/X account named True Promise promgulated the notion that information gleaned from [[Google Trends]] inidicated that the suspect’s name had been searched hundreds of times in Israel a day before the incident. According to the ''[[Free Press Journal]]'', this idea was debunked. Another widely spread social media post asserted that he had been seen wearing a sweatshirt associated with the [[Israel Defense Force]], but this claim could not be independently confirmed.<ref>{{cite web |url=https://www.freepressjournal.in/world/was-shooting-staged-viral-posts-claim-name-of-accused-was-searched-hundreds-of-times-in-israel-before-incident |title=Was Trump Shooting Staged? Viral Posts Claim Name Of Accused Was Searched Hundreds Of Times In Israel Before Incident |author=Mishra |publication-date=April 26, 2025 |work=[[The Free Press Journal]] |access-date=April 26, 2026 |quote=(...) However, verification efforts found that the suspect's name began trending in Israel only after the shooting took place, contradicting the claim. (...) Another viral post alleged that the suspect was seen wearing a sweatshirt associated with the Israel Defense Forces. This claim, however, could not be independently verified. |date=April 26, 2026|first=Vinay}}</ref><ref>{{cite AV media |date=April 26, 2026 |title=White House Dinner Shooter Cole Allen In 'IDF Sweatshirt'? Viral Photo Fuels Israel Speculation |medium=Internet video |url=https://timesofindia.indiatimes.com/videos/international/white-house-dinner-shooter-cole-allen-in-idf-sweatshirt-viral-photo-fuels-israel-speculation/videoshow/130534261.cms |access-date=April 26, 2026 |publisher=[[The Times of India]] |quote=[The video describes how the rumors about the suspect's connection to Israel (and him being a Democrat assassin according to [[Laura Loomer]]) were spread, debunking them. Total running time: 7:14 min.] }}</ref> A viral image of a passport belonging to an [[India]]n woman, who was supposedly married to the suspect, was in fact an [[Generative AI|AI-generated]] forgery.<ref name=priyanka>{{cite news |last1=Biswas |first1=Shuvrajit Das |title=Cole Tomas Allen: Fact-checking claims about White House correspondents' dinner shooting suspect's wife and marriage |url=https://www.hindustantimes.com/world-news/us-news/cole-tomas-allen-married-fact-check-claims-about-wife-white-house-correspondents-dinner-shooting-suspect-motive-details-101777237413313.html |access-date=April 27, 2026 |work=[[Hindustan Times]] |date=April 27, 2026 |language=en}}</ref>
 
 ==See also==
+
 {{Portal|Washington, D.C.|Law|Journalism}}
 * [[2026 in Washington, D.C.]]
 * [[2025 shootings of Minnesota legislators]]
 * [[Attempted assassination of Ronald Reagan]], occurred at the same hotel
 * [[Security incidents involving Donald Trump]]
+
+==External links==
+*[https://www.courthousenews.com/wp-content/uploads/2026/04/cole-tomas-allen-white-house-correspondents-dinner-arrest-affidavit.pdf Affadavit in support of a criminal complaint]
 
 ==References==
 {{Reflist}}
