@@ -1,9 +1,9 @@
-=== Wikipedia Revision #748 ===
+=== Wikipedia Revision #749 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351428609
-Timestamp: 2026-04-27T21:55:02Z
-Editor: Maykiwi
-Comment: /* Analysis and conspiracy theories */ Added a source.
+Revision ID: 1351428876
+Timestamp: 2026-04-27T21:57:33Z
+Editor: Mikewem
+Comment: /* Analysis and conspiracy theories */Seisdedos does not cite these names
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -106,7 +106,7 @@ The US Secret Service issued an official statement confirming an investigation h
 
 ==Analysis and conspiracy theories==
 
-''[[El País]]''{{'}}s correspondent Iker Seisdedos described the shooting as a third attempt on Trump's life, after the 2024 assassination attempts [[Attempted assassination of Donald Trump in Pennsylvania|in Pennsylvania]] and [[Attempted assassination of Donald Trump in Florida|in Florida]], and characterized it as "another sign of the increasingly tense atmosphere in the United States". Seisdedos placed the incident in the context of recent political violence in the United States, citing attacks or plots targeting figures such as [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], [[Melissa Hortman]], [[John Hoffman (Minnesota politician)|John Hoffman]], and [[Charlie Kirk]].<ref name=SeisdedosPaís /> 
+''[[El País]]''{{'}}s correspondent Iker Seisdedos described the shooting as a third attempt on Trump's life, after the 2024 assassination attempts [[Attempted assassination of Donald Trump in Pennsylvania|in Pennsylvania]] and [[Attempted assassination of Donald Trump in Florida|in Florida]], and characterized it as "another sign of the increasingly tense atmosphere in the United States". Seisdedos placed the incident in the context of recent political violence in the United States, citing attacks or plots targeting figures such as [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], and [[Charlie Kirk]].<ref name=SeisdedosPaís /> 
 
 [[Luke Broadwater]], White House correspondent for ''[[The New York Times]]'', discussed the shooting in the context of security concerns and recent threats against Trump.<ref>{{cite news |last=Broadwater |first=Luke |url=https://www.nytimes.com/2026/04/26/us/politics/trump-gunman-security-violence.html |title=Again, a Gunman Got Perilously Close to Trump |work=[[The New York Times]] |date=April 26, 2026 |access-date=April 26, 2026}}</ref> [[David Smith (journalist)|David Smith]], the Washington bureau chief for ''[[The Guardian]]'', wrote that the incident reflected the prevalence of political violence in the United States,<ref>{{cite news |url=https://www.theguardian.com/us-news/2026/apr/26/white-house-correspondents-dinner-shooting-covering-trump |title=I've covered Trump for a decade. At the White House correspondents' dinner, darkness came viscerally close |work=[[The Guardian]] |last=Smith |first=David |date=April 26, 2026 |publication-place=Washington |access-date=April 26, 2026}}</ref> and noted that Trump himself had been criticized in the past for violent suggestions, such as purging the US of crime on "one really violent day".<ref>{{cite news|url=https://www.theguardian.com/us-news/2026/apr/26/white-house-correspondents-dinner-shooting-washington-dc|title=Washington in shock after White House press dinner shooting: 'an angry, polarized nation'|work=The Guardian|last=Smith|first=David|date=April 26, 2026|access-date=April 26, 2026}}</ref>
 
