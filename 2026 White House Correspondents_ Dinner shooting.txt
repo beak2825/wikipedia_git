@@ -1,8 +1,8 @@
-=== Wikipedia Revision #686 ===
+=== Wikipedia Revision #687 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351403448
-Timestamp: 2026-04-27T18:47:13Z
-Editor: Maxeto0910
+Revision ID: 1351403540
+Timestamp: 2026-04-27T18:47:45Z
+Editor: AGiantPulsatingMindisaTerribleThingtoWaste
 Comment: 
 ======================================================================
 
@@ -27,6 +27,9 @@ Comment:
 | fatalities = 0
 | injuries = 2 (1 from gunfire, suspect sustained non-gunshot wounds)
 | accused = <!-- Do NOT add a name until there is a conviction -->
+| charges = * Using a firearm during a crime of violence <ref name="APNewsLive">{{cite news |title=Live updates: Trump unharmed after shooting incident outside the White House correspondents' dinner |url=https://apnews.com/live/trump-shooting-correspondents-dinner |editor-last=Yee |editor-first=Curtis |work=[[Associated Press]] |date=April 25, 2026 |access-date=April 25, 2026}}</ref><ref name=":5" /><ref name="CBS" />
+* Assault on a federal officer using a dangerous weapon <ref name="APNewsLive">{{cite news |title=Live updates: Trump unharmed after shooting incident outside the White House correspondents' dinner |url=https://apnews.com/live/trump-shooting-correspondents-dinner |editor-last=Yee |editor-first=Curtis |work=[[Associated Press]] |date=April 25, 2026 |access-date=April 25, 2026}}</ref><ref name=":5" /><ref name="CBS" />
+* Attempted assassination of President Donald Trump <ref>{{Cite web |last=O'Connell |first=Oliver |last2=Livesay |first2=Brandon |date=2026-04-27 |title=White House correspondents' dinner suspect charged with attempting to assassinate president |url=https://www.bbc.com/news/live/c1je28p42ret?post=asset%3Af9e2bdef-a02a-4a70-84b7-5c3be3cbd1d5#post |access-date=2026-04-27 |website=BBC News |language=en-GB}}</ref><ref>{{Cite web |date=2026-04-27 |title=Accused media gala shooter charged with attempt to assassinate Trump |url=https://www.euronews.com/2026/04/27/man-charged-with-attempted-assassination-of-trump-in-white-house-correspondents-dinner-sho |access-date=2026-04-27 |website=[[euronews]] |language=en|last=Blackburn|first=Gavin}}</ref>
 | perpetrator = <!-- Do NOT add a name until there is a conviction -->
 | type = {{hlist |[[Political violence in the United States|Political violence]]<ref name ="CBS" />| |shooting}}
 | motive = Under investigation
