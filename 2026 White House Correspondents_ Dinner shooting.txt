@@ -1,9 +1,9 @@
-=== Wikipedia Revision #839 ===
+=== Wikipedia Revision #840 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351478202
-Timestamp: 2026-04-28T05:31:36Z
+Revision ID: 1351479183
+Timestamp: 2026-04-28T05:44:03Z
 Editor: Nightscream
-Comment: ce
+Comment: Why is the publisher, publictaion date and author names omitted from this cite?
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -29,7 +29,7 @@ Comment: ce
 | accused = Cole Tomas Allen
 | charges = * Using a firearm during a crime of violence
 * Transportation of firearm in interstate commerce with intent to commit a felony
-* [[List of United States presidential assassination attempts and plots|Attempt to assassinate the president of the United States]]<ref>{{Cite news |date=2026-04-27 |title=Suspect in White House correspondents' dinner shooting faces three charges in first court appearance |url=https://www.nbcnews.com/news/us-news/cole-allen-trump-assassination-attempt-charge-court-hearing-rcna342356 |archive-url=https://web.archive.org/web/20260427211250/https://www.nbcnews.com/news/us-news/cole-allen-trump-assassination-attempt-charge-court-hearing-rcna342356 |archive-date=2026-04-27 |access-date=2026-04-27|publisher=[[NBC News]]|language=en-US}}</ref><ref>{{Cite news |title=Suspect in White House Correspondents' Dinner shooting charged with assassination attempt |url=https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-thomas-allen-arraignment/ |archive-url=https://web.archive.org/web/20260427211939/https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-thomas-allen-arraignment/ |archive-date=2026-04-27 |access-date=2026-04-27 |language=en-US}}</ref>
+* [[List of United States presidential assassination attempts and plots|Attempt to assassinate the president of the United States]]<ref>{{Cite news |date=2026-04-27 |title=Suspect in White House correspondents' dinner shooting faces three charges in first court appearance |url=https://www.nbcnews.com/news/us-news/cole-allen-trump-assassination-attempt-charge-court-hearing-rcna342356 |archive-url=https://web.archive.org/web/20260427211250/https://www.nbcnews.com/news/us-news/cole-allen-trump-assassination-attempt-charge-court-hearing-rcna342356 |archive-date=2026-04-27 |access-date=2026-04-27|publisher=[[NBC News]]|language=en-US}}</ref><ref>{{Cite news |title=Suspect in White House Correspondents' Dinner shooting charged with assassination attempt |url=https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-thomas-allen-arraignment/|author=Rosenm Jacob; Linton, Caroline|publisher=[[CBS News]]|language=en-US|url-status=live|date=April 27, 2026|access-date=April 28, 2026|archive-date=April 27, 2026|archive-url=https://web.archive.org/web/20260427211939/https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-thomas-allen-arraignment/}}</ref>
 | perpetrator = <!-- Do NOT add a name until there is a conviction -->
 | type = {{hlist |[[Political violence in the United States|Political violence]]<ref name ="CBS" />| |shooting}}
 | motive = Under investigation
