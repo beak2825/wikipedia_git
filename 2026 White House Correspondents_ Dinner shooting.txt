@@ -1,12 +1,12 @@
-=== Wikipedia Revision #905 ===
+=== Wikipedia Revision #906 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351617733
-Timestamp: 2026-04-29T02:45:27Z
+Revision ID: 1351618271
+Timestamp: 2026-04-29T02:50:21Z
 Editor: PublicDomainFan08
-Comment: /* Evacuation */
+Comment: 
 ======================================================================
 
-{{Short description|Incident at US political–media gala}}
+{{Short description|2026 shooting in Washington, D.C.}}
 {{Requested move notice|1=Attempted assassination of Donald Trump in Washington, D.C.|2=Talk:2026 White House Correspondents' Dinner shooting#Requested move 27 April 2026}}
 {{pp-extended|small=yes}}
 {{Use American English|date=April 2026}}
