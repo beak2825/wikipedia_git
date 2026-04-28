@@ -1,15 +1,16 @@
-=== Wikipedia Revision #863 ===
+=== Wikipedia Revision #864 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351512635
-Timestamp: 2026-04-28T12:49:26Z
-Editor: Randy Kryn
-Comment: add descriptor per accuracy
+Revision ID: 1351521116
+Timestamp: 2026-04-28T14:04:09Z
+Editor: Davide King
+Comment: [[MOS:ORDER]]
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
+{{Requested move notice|1=Attempted assassination of Donald Trump in Washington, D.C.|2=Talk:2026 White House Correspondents' Dinner shooting#Requested move 27 April 2026}}
 {{pp-extended|small=yes}}
 {{Use American English|date=April 2026}}
-{{Use mdy dates|date=April 2026}}{{Requested move notice|1=Attempted assassination of Donald Trump in Washington, D.C.|2=Talk:2026 White House Correspondents' Dinner shooting#Requested move 27 April 2026}}
+{{Use mdy dates|date=April 2026}}
 {{Infobox civilian attack
 | title = 2026 White House Correspondents' Dinner shooting
 | image = File:Hilton Washington - view from T Street.JPG
@@ -21,13 +22,15 @@ Comment: add descriptor per accuracy
 | location = [[Washington Hilton]]<br />[[Washington, D.C.]], US
 | coordinates = {{coord|38|54|59|N|77|02|43|W|type:event_region:US-DC|display=inline,title}}
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
-| weapons = * [[12-gauge]] [[Mossberg Maverick 88]] [[pump-action shotgun]]
+| weapons =
+* [[12-gauge]] [[Mossberg Maverick 88]] [[pump-action shotgun]]
 * [[.38 Super]] [[Rock Island Armory 1911 series|Armscor Precision]] [[semi-automatic pistol]]
 * Multiple [[knives]]<ref>{{cite news |url=https://www.nbcnews.com/news/us-news/shooting-suspect-white-house-correspondents-dinner-cole-thomas-allen-rcna342146 |title=Suspect in White House Correspondents' dinner shooting wrote of targeting Trump administration |work=[[NBC News]] |date=April 25, 2026}}</ref>
 | fatalities = 0
 | injuries = 2 (1 from gunfire, suspect sustained non-gunshot injuries)
 | accused = Cole Tomas Allen
-| charges = * Using a firearm during a crime of violence
+| charges =
+* Using a firearm during a crime of violence
 * Transportation of firearm in interstate commerce with intent to commit a felony
 * [[List of United States presidential assassination attempts and plots|Attempt to assassinate the president of the United States]]<ref>{{Cite news |date=April 27, 2026 |title=Suspect in White House correspondents' dinner shooting faces three charges in first court appearance |url=https://www.nbcnews.com/news/us-news/cole-allen-trump-assassination-attempt-charge-court-hearing-rcna342356 |archive-url=https://web.archive.org/web/20260427211250/https://www.nbcnews.com/news/us-news/cole-allen-trump-assassination-attempt-charge-court-hearing-rcna342356 |archive-date=April 27, 2026 |access-date=April 27, 2026 |work=[[NBC News]] |language=en-US}}</ref><ref>{{Cite news |title=Suspect in White House Correspondents' Dinner shooting charged with assassination attempt |url=https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-thomas-allen-arraignment/ |last1=Rosenm |first1=Jacob |last2=Linton |first2=Caroline |work=[[CBS News]] |language=en-US |url-status=live |date=April 27, 2026 |access-date=April 28, 2026 |archive-date=April 27, 2026 |archive-url=https://web.archive.org/web/20260427211939/https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-thomas-allen-arraignment/}}</ref>
 | perpetrator = <!-- Do NOT add a name until there is a conviction -->
