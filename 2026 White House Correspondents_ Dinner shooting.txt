@@ -1,9 +1,9 @@
-=== Wikipedia Revision #911 ===
+=== Wikipedia Revision #912 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351619686
-Timestamp: 2026-04-29T03:00:25Z
-Editor: PublicDomainFan08
-Comment: 
+Revision ID: 1351623667
+Timestamp: 2026-04-29T03:34:27Z
+Editor: WWGB
+Comment: /* top */ no interpretations appropriate
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -30,7 +30,7 @@ Comment:
 | injuries = 2{{efn|1 from gunfire, suspect sustained non-gunshot injuries}}
 | accused = Cole Tomas Allen
 | charges =3 counts{{efn|
-* [[List of United States presidential assassination attempts and plots|Attempting to assassinate the president of the United States]]
+*Attempting to assassinate the president of the United States]]
 * Using a firearm during a crime of violence
 * Transportation of firearm in interstate commerce with intent to commit a felony<ref name=NBCNews4.27.26/><ref>{{Cite news |title=Suspect in White House Correspondents' Dinner shooting charged with assassination attempt |url=https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-thomas-allen-arraignment/ |last1=Rosenm |first1=Jacob |last2=Linton |first2=Caroline |work=[[CBS News]] |language=en-US |url-status=live |date=April 27, 2026 |access-date=April 28, 2026 |archive-date=April 27, 2026 |archive-url=https://web.archive.org/web/20260427211939/https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-thomas-allen-arraignment/}}</ref>}}
 | perpetrator = <!-- Do NOT add a name until there is a conviction -->
