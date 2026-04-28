@@ -1,9 +1,9 @@
-=== Wikipedia Revision #833 ===
+=== Wikipedia Revision #834 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351469069
-Timestamp: 2026-04-28T03:57:36Z
-Editor: Natg 19
-Comment: Unnecessary list of 20+ leaders
+Revision ID: 1351470514
+Timestamp: 2026-04-28T04:15:31Z
+Editor: AML KING
+Comment: 
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -104,7 +104,7 @@ During his briefing later that evening, Trump said the venue "was not a particul
 === US Secret Service ===
 The US Secret Service issued an official statement confirming an investigation had begun and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
 
-=== International ===<
+=== International ===
 Leaders from around the world condemned the shooting as an act of [[political violence]], while also expressing relief that all attendees were safe.<ref>{{Cite news |last=Smee |first=Ben |date=April 26, 2026 |title='Violence must never be the way': world leaders react to Washington shooting at Trump event |url=https://www.theguardian.com/us-news/2026/apr/26/violence-must-never-be-the-way-world-leaders-react-to-washington-shooting-at-trump-event |access-date=April 26, 2026 |work=[[The Guardian]] |language=en-GB |issn=0261-3077}}</ref><ref>{{cite web |title=World leaders react to Washington press gala shooting |url=https://www.lemonde.fr/en/international/article/2026/04/26/world-leaders-react-to-washington-press-gala-shooting_6752848_4.html |work=[[Le Monde]] |access-date=26 April 2026 |date=26 April 2026|agency=[[Agence France-Presse]]}}</ref><ref>{{Cite news |title=World reacts to shooting at White House correspondents' dinner |url=https://www.aljazeera.com/news/2026/4/26/world-reacts-to-shooting-at-white-house-correspondents-dinner |access-date=2026-04-26 |work=[[Al Jazeera English|Al Jazeera]] |language=en |date=2026-04-26 |agency=[[Associated Press]]}}</ref>
 
 ==Analysis==
