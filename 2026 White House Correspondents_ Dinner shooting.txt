@@ -1,9 +1,9 @@
-=== Wikipedia Revision #897 ===
+=== Wikipedia Revision #898 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351597785
-Timestamp: 2026-04-29T00:12:50Z
+Revision ID: 1351600925
+Timestamp: 2026-04-29T00:34:57Z
 Editor: Einsof
-Comment: /* Accused */ once again
+Comment: /* Greater Los Angeles */ [[WP:THOUGHTSANDPRAYERS]]
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -107,7 +107,7 @@ The US Secret Service issued an official statement confirming an investigation h
 === Greater Los Angeles ===
 A computer science professor at [[California State University, Dominguez Hills]], told the [[Associated Press]] that Allen took a few of his classes before graduating with a [[Master of Science|master's degree in computer science]] in 2025. He described Allen as "a very good student indeed, always sitting in the first row of my class, paying attention, and frequently emailing me with coursework questions", adding that he was very shocked to hear that Allen was the suspect in the attack.<ref name="Breeze">{{cite news |title=Accused attacker at Washington media dinner is a tutor and computer engineer from California |url=https://apnews.com/article/trump-correspondents-dinner-shooter-cole-tomas-allen-ea98b14e839217985bd7cf5ab169fb65 |work=[[Associated Press]] |date=April 27, 2026 |access-date=April 27, 2026 |last1= Taxin|first1=Amy |first2= Michael |last2=Biesecker |first3=Eric |last3=Tucker}}</ref> Neighbors who spoke to the ''[[Los Angeles Times]]'' said that Allen had just moved to the Old Torrance area six months prior to the attack.<ref name="LAT">{{cite news |title=What we know about Cole Tomas Allen, Torrance teacher suspected in D.C. shooting |url=https://www.latimes.com/california/story/2026-04-25/suspect-california-trump-white-house-dinner |work=[[Los Angeles Times]] |date=April 26, 2026 |access-date=April 26, 2026 |last=Winton |first=Richard}}</ref> A pastor at [[Pasadena, California|Pasadena]] United Reformed Church told [[National Public Radio]] that Allen had attended his services while at [[California Institute of Technology]] from September 2013 until graduating in June 2017 with a [[Bachelor of Science]] degree, describing Allen as a "nice, gentle, smart young man", a "good guy" and "quiet".<ref name="Pasadena" /> 
 
-Torrance mayor George K. Chen condemned the violence in Washington.<ref name="LAT" /> Chen said in a statement on Allen's arrest, "We are aware of reports identifying the suspect as a resident of Torrance. While that connection is deeply troubling, one individual’s alleged actions do not define our city or the values of the more than 143,000 residents who call Torrance home. Torrance is a community built on respect, diversity, hard work, and public safety."<ref name="Pasadena" /><ref name="LAT" />
+Torrance mayor George K. Chen condemned the violence in Washington.<ref name="LAT" /><ref name="Pasadena" /><ref name="LAT" />
 
 === International ===
 Leaders from around the world condemned the shooting as an act of [[political violence]], while also expressing relief that all attendees were safe.<ref>{{Cite news |last=Smee |first=Ben |date=April 26, 2026 |title='Violence must never be the way': world leaders react to Washington shooting at Trump event |url=https://www.theguardian.com/us-news/2026/apr/26/violence-must-never-be-the-way-world-leaders-react-to-washington-shooting-at-trump-event |access-date=April 26, 2026 |work=[[The Guardian]] |language=en-GB |issn=0261-3077}}</ref><ref>{{cite web |title=World leaders react to Washington press gala shooting |url=https://www.lemonde.fr/en/international/article/2026/04/26/world-leaders-react-to-washington-press-gala-shooting_6752848_4.html |work=[[Le Monde]] |access-date=26 April 2026 |date=26 April 2026|agency=[[Agence France-Presse]]}}</ref><ref>{{Cite news |title=World reacts to shooting at White House correspondents' dinner |url=https://www.aljazeera.com/news/2026/4/26/world-reacts-to-shooting-at-white-house-correspondents-dinner |access-date=2026-04-26 |work=[[Al Jazeera English|Al Jazeera]] |language=en |date=2026-04-26 |agency=[[Associated Press]]}}</ref>
