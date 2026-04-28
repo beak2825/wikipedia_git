@@ -1,9 +1,9 @@
-=== Wikipedia Revision #914 ===
+=== Wikipedia Revision #915 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351625061
-Timestamp: 2026-04-29T03:44:56Z
-Editor: AML KING
-Comment: Fixed note b
+Revision ID: 1351625308
+Timestamp: 2026-04-29T03:47:08Z
+Editor: WWGB
+Comment: /* top */
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -14,7 +14,7 @@ Comment: Fixed note b
 {{Infobox civilian attack
 | title = 2026 White House Correspondents' Dinner shooting
 | image = File:President Trump holds court inside the Oval Office after the WHCD shooting (HG4AWZQagAAUMrG).jpg
-| caption = President [[Donald Trump]] holding a meeting inside the [[Oval Office]] with [[Second cabinet of Donald Trump|cabinet members]], roughly a few minutes after the shooting
+| caption = President [[Donald Trump]] holding a meeting inside the [[Oval Office]] with [[Second cabinet of Donald Trump|cabinet members]], soon after the shooting
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
 | time = 8:34 p.m.<ref name="time">{{cite news |title=How the White House Correspondents' Dinner shooting unfolded |url=https://www.cbsnews.com/news/shooting-white-house-correspondents-dinner-video-timeline/ |work=[[CBS News]] |date=April 26, 2026 |access-date=April 27, 2026 |archive-date=April 26, 2026 |archive-url=https://web.archive.org/web/20260426145616/https://www.cbsnews.com/news/shooting-white-house-correspondents-dinner-video-timeline/ |url-status=live }}</ref>
