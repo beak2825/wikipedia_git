@@ -1,9 +1,9 @@
-=== Wikipedia Revision #868 ===
+=== Wikipedia Revision #869 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351521623
-Timestamp: 2026-04-28T14:08:32Z
+Revision ID: 1351521731
+Timestamp: 2026-04-28T14:09:17Z
 Editor: ImVeryStupid
-Comment: /* Local reactions */
+Comment: Not his mother.
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -87,7 +87,7 @@ A computer science professor at [[California State University, Dominguez Hills]]
 
 Torrance mayor George K. Chen condemned the violence in Washington.<ref name="LAT" /> Chen said in a statement on Allen's arrest, "We are aware of reports identifying the suspect as a resident of Torrance. While that connection is deeply troubling, one individual’s alleged actions do not define our city or the values of the more than 143,000 residents who call Torrance home. Torrance is a community built on respect, diversity, hard work, and public safety."<ref name="Pasadena" /><ref name="LAT" />
 
-The staff at C2 Education in Torrance released a statement to [[KTTV]] following Allen's arrest stating, "We were shocked to hear the news of the horrifying incident that transpired at the White House Correspondents’ Dinner. We are cooperating fully with law enforcement to assist them in their investigation. Violence of any kind is never the answer."<ref name="Reaction" /> Allen's mother also spoke to KTTV following the investigation, stating that "she never noticed concerning behavior and believed her then-11-year-old daughter was safe during tutoring sessions."<ref name="Reaction" />
+The staff at C2 Education in Torrance released a statement to [[KTTV]] following Allen's arrest stating, "We were shocked to hear the news of the horrifying incident that transpired at the White House Correspondents’ Dinner. We are cooperating fully with law enforcement to assist them in their investigation. Violence of any kind is never the answer."<ref name="Reaction" />
 
 ==Aftermath==
 [[File:President Trump Delivers Remarks, Apr. 25, 2026.webm|thumb|start=19:16|thumbtime=19:53|President Trump addresses the press two hours after the shooting.]]
