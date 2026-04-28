@@ -1,9 +1,9 @@
-=== Wikipedia Revision #886 ===
+=== Wikipedia Revision #887 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351576859
-Timestamp: 2026-04-28T21:13:28Z
+Revision ID: 1351577744
+Timestamp: 2026-04-28T21:20:03Z
 Editor: Mikewem
-Comment: /* Responses */Ce
+Comment: /* Federal */Ce
 ======================================================================
 
 {{Short description|Incident at US political–media gala}}
@@ -99,7 +99,7 @@ Shortly after the incident, Trump posted on [[Truth Social]]: "Quite an evening 
 
 During his briefing later that evening, Trump said the venue "was not a particularly secure building" and used it as support for the existence of the [[White House State Ballroom|White House Ballroom]].<ref>{{Cite news |date=April 26, 2026 |title=Live Updates: Trump Speaks After Gunfire Near Correspondents' Dinner |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting |access-date=April 26, 2026 |work=[[The New York Times]] |language=en-US |issn=0362-4331 }}</ref> He also doubted any connection of the shooter with the [[2026 Iran war]] and said it would not stop him from "winning the war in Iran".<ref>{{cite web |date=April 26, 2026 |title=Trump says shooting won't 'deter' him from Iran war |work=[[The Daily Star (Bangladesh)|The Daily Star]] |url=https://www.thedailystar.net/news/world/us-israel-war-iran/news/trump-says-shooting-wont-deter-him-iran-war-4160886 |access-date=April 26, 2026 |agency=[[Agence France-Presse]]}}</ref> Former president [[Barack Obama]] condemned the assassination attempt against President Trump.<ref>{{Cite web |date=April 26, 2026 |title=Obama denounces shooting at Trump gala dinner |url=https://gulfnews.com/world/americas/obama-denounces-shooting-at-trump-gala-dinner-1.500520096 |access-date=April 27, 2026 |agency=Agence France Presse |publisher=Gulf News |language=en-US}}</ref>
 
-Days after the incident, Donald and Melania Trump both accused talk show host [[Jimmy Kimmel]] of inciting violence against them and accused him of strengthening the political rift within America. Days before the shooting, Kimmel joked about the White House Correspondents' Dinner, stating “Our first lady Melania is here...So beautiful, Mrs Trump, you have a glow like an expectant widow.” Kimmel responded, stating that the joke was made days before the incident and that it has been based around their age difference and Melania's poker face during most events and reiterated that he was against any form of gun violence.<ref>{{Cite news |last=Stein |first=Chris |date=2026-04-28 |title=Jimmy Kimmel defends Melania ‘widow’ joke after the Trumps call for him to be fired |url=https://www.theguardian.com/us-news/2026/apr/27/melania-trump-jimmy-kimmel-abc-spat |access-date=2026-04-28 |work=The Guardian |language=en-GB |issn=0261-3077}}</ref>
+Two days after the incident, Donald and Melania Trump both accused talk show host [[Jimmy Kimmel]] of inciting violence against them and accused him of strengthening the political rift within America. Three days before the shooting, Kimmel made a joke on his show while pretending to be the host of the upcoming White House Correspondents' Dinner, stating “Our first lady Melania is here...So beautiful, Mrs Trump, you have a glow like an expectant widow.” Kimmel responded to the accusations, stating that the joke was made days before the incident and that it has been based around their age difference and Melania's poker face during most events and reiterated that he was against any form of gun violence.<ref>{{Cite news |last=Stein |first=Chris |date=2026-04-28 |title=Jimmy Kimmel defends Melania ‘widow’ joke after the Trumps call for him to be fired |url=https://www.theguardian.com/us-news/2026/apr/27/melania-trump-jimmy-kimmel-abc-spat |access-date=2026-04-28 |work=The Guardian |language=en-GB |issn=0261-3077}}</ref>
 
 ==== US Secret Service ====
 The US Secret Service issued an official statement confirming an investigation had begun and that all protectees were safe: "The U.S. Secret Service<!-- This is a quote, and in this instance [[MOS:US]] should be disregarded. -->, in coordination with the Metropolitan Police Department, is investigating a shooting incident near the main magnetometer screening area at the White House Correspondents' dinner. The president and first lady are safe along [with] all protectees."<ref name=":2" />
