@@ -1,9 +1,9 @@
-=== Wikipedia Revision #940 ===
+=== Wikipedia Revision #941 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351726550
-Timestamp: 2026-04-29T19:30:37Z
-Editor: PublicDomainFan08
-Comment: /* Accused */
+Revision ID: 1351727427
+Timestamp: 2026-04-29T19:36:33Z
+Editor: Mikewem
+Comment: What the body sources say
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -22,8 +22,8 @@ Comment: /* Accused */
 | location = [[Washington Hilton]]<br />[[Washington, D.C.]], US
 | coordinates = {{coord|38|54|59|N|77|02|43|W|type:event_region:US-DC|display=inline,title}}
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
-| weapons = * [[12-gauge]] [[Mossberg Maverick 88]] [[pump-action shotgun]]
-* [[.38 Super]] [[Rock Island Armory 1911 series|Armscor Precision]] [[semi-automatic pistol]]
+| weapons = * [[shotgun]]
+* [[handgun]]
 * Multiple [[knives]]
 | fatalities = 0
 | injuries = 2{{efn|1 from gunfire, suspect sustained non-gunshot injuries}}
