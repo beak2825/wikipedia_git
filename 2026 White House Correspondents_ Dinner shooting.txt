@@ -1,9 +1,9 @@
-=== Wikipedia Revision #921 ===
+=== Wikipedia Revision #922 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351655959
-Timestamp: 2026-04-29T09:25:06Z
-Editor: Cdjp1
-Comment: formatted some of the refs
+Revision ID: 1351661673
+Timestamp: 2026-04-29T10:43:20Z
+Editor: Trade
+Comment: See talk page
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -24,7 +24,7 @@ Comment: formatted some of the refs
 | target = <!-- Do NOT add Donald Trump as target until sources have confirmed it -->
 | weapons = * [[12-gauge]] [[Mossberg Maverick 88]] [[pump-action shotgun]]
 * [[.38 Super]] [[Rock Island Armory 1911 series|Armscor Precision]] [[semi-automatic pistol]]
-* Multiple [[knives]]<ref>{{cite news |url=https://www.nbcnews.com/news/us-news/shooting-suspect-white-house-correspondents-dinner-cole-thomas-allen-rcna342146 |title=Suspect in White House Correspondents' dinner shooting wrote of targeting Trump administration |work=[[NBC News]] |date=April 25, 2026}}</ref>
+* Multiple [[knives]]
 | fatalities = 0
 | injuries = 2{{efn|1 from gunfire, suspect sustained non-gunshot injuries}}
 | accused = Cole Tomas Allen
