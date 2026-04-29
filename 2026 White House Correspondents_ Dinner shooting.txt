@@ -1,9 +1,9 @@
-=== Wikipedia Revision #949 ===
+=== Wikipedia Revision #950 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351737075
-Timestamp: 2026-04-29T20:46:22Z
-Editor: MrPersonHumanGuy
-Comment: /* Federal */ [[MOS:CURLY]]
+Revision ID: 1351739696
+Timestamp: 2026-04-29T21:07:13Z
+Editor: ShallowC
+Comment: added accused’s name to Infobox
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -27,7 +27,7 @@ Comment: /* Federal */ [[MOS:CURLY]]
 * Multiple [[knives]]
 | fatalities = 0
 | injuries = 2{{efn|1 from gunfire, suspect sustained non-gunshot injuries}}
-| accused = 
+| accused = Cole Tomas Allen
 | charges = 3 counts{{efn|
 * [[Threatening the president of the United States|Attempting to assassinate the president of the United States]]
 * Using a firearm during a crime of violence
