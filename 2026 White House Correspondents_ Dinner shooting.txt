@@ -1,9 +1,9 @@
-=== Wikipedia Revision #942 ===
+=== Wikipedia Revision #943 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351728729
-Timestamp: 2026-04-29T19:44:35Z
+Revision ID: 1351728973
+Timestamp: 2026-04-29T19:46:06Z
 Editor: Mikewem
-Comment: /* Shooting */Better ref
+Comment: Ref not needed for infobox
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -17,7 +17,7 @@ Comment: /* Shooting */Better ref
 | caption = President [[Donald Trump]] holding a meeting inside the [[Oval Office]] with [[Second cabinet of Donald Trump|cabinet members]], soon after the shooting
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
-| time = 8:36 p.m.<ref name="WP">{{cite news |title=Video shows moment Secret Service officer fired at correspondents’ dinner suspect |url=https://www.washingtonpost.com/investigations/2026/04/29/white-house-correspondents-dinner-video-new/ |work=[[The Washington Post]] |date=April 29, 2026 |access-date=April 29, 2026  }}</ref>
+| time = 8:36 p.m.
 | timezone = [[Eastern Daylight Time|EDT]]; [[UTC−04:00]]
 | location = [[Washington Hilton]]<br />[[Washington, D.C.]], US
 | coordinates = {{coord|38|54|59|N|77|02|43|W|type:event_region:US-DC|display=inline,title}}
