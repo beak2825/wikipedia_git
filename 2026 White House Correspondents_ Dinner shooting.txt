@@ -1,9 +1,9 @@
-=== Wikipedia Revision #939 ===
+=== Wikipedia Revision #940 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351725110
-Timestamp: 2026-04-29T19:21:15Z
-Editor: Mikewem
-Comment: Notes section
+Revision ID: 1351726550
+Timestamp: 2026-04-29T19:30:37Z
+Editor: PublicDomainFan08
+Comment: /* Accused */
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -80,8 +80,8 @@ Trump remained inside the hotel in a secure area while officials assessed the si
 == Accused ==
 {{Infobox person
 | name               = Cole Allen
-| image              = April 2026 WH correspondents suspect 01.jpg
-| caption            = Shortly after the shooting, President [[Donald Trump]] posted a photo on [[Truth Social]] of the arrest of Cole Tomas Allen.
+| image              = Official Arrest Photo of Cole Tomas Allen.jpg
+| caption            = Official photograph of Allen, taken by law enforcement shortly after the attack 
 | birth_name         = Cole Tomas Allen
 | birth_date         = {{birth date and age|1995|4|11}}
 | birth_place        = 
