@@ -1,7 +1,7 @@
-=== Wikipedia Revision #963 ===
+=== Wikipedia Revision #964 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351772616
-Timestamp: 2026-04-30T01:46:52Z
+Revision ID: 1351772653
+Timestamp: 2026-04-30T01:47:06Z
 Editor: Another Believer
 Comment: right align per MOS:SANDWICH
 ======================================================================
@@ -63,7 +63,7 @@ White House press secretary [[Karoline Leavitt]] said that a discussion about th
 ==Incident==
 
 ===Shooting===
-[[File:April 2026 White House 2026 White House Correspondents' Dinner shooting suspect entering hotel.webm|thumb|CCTV footage of the suspect entering the secure area near the ballroom|left]]
+[[File:April 2026 White House 2026 White House Correspondents' Dinner shooting suspect entering hotel.webm|thumb|CCTV footage of the suspect entering the secure area near the ballroom]]
 
 At about 8:00 pm [[Eastern Time Zone|EDT]], the suspect took a photo of himself standing in front of the mirror in his hotel room that he had reportedly had booked at the venue, dressed in black with a red neck tie. He reportedly also wore a small leather bag, a shoulder holster, a sheathed knife, pliers and wire cutters, before taking an unguarded back stairwell from his room 10 floors up to the ballroom.<ref name=":8" /><ref name=":9">{{Cite web |last=Lloyd |first=Jonathan |date=2026-04-29 |title=Torrance man charged with attempt to assassinate President Trump in Correspondents' Dinner attack |url=https://www.nbclosangeles.com/news/local/cole-tomas-allen-dc-correspondents-dinner-shooting-suspect-doj-filing/3883228/ |access-date=2026-04-29 |website=NBC Los Angeles |language=en-US}}</ref>
 
