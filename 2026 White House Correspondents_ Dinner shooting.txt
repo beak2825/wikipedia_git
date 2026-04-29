@@ -1,9 +1,9 @@
-=== Wikipedia Revision #926 ===
+=== Wikipedia Revision #927 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351679758
-Timestamp: 2026-04-29T13:17:50Z
-Editor: Another Believer
-Comment: /* Aftermath */ feel free to revert, but I don't think we need a subsection heading State visit by Charles III to the United States for 2 sentences
+Revision ID: 1351691422
+Timestamp: 2026-04-29T14:54:49Z
+Editor: ScarletViolet
+Comment: /* See also */ Already mentioned in the body, so no need [[MOS:NOTSEEALSO]]
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -158,7 +158,6 @@ The main reported false narratives are:
 ==See also==
 * [[2025 shootings of Minnesota legislators]]
 * [[2026 in Washington, D.C.]]
-* [[Attempted assassination of Ronald Reagan]], occurred at the same hotel
 * [[Security incidents involving Donald Trump]]
 
 ==References==
