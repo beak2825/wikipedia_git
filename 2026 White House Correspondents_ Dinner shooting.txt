@@ -1,9 +1,9 @@
-=== Wikipedia Revision #953 ===
+=== Wikipedia Revision #954 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351746647
-Timestamp: 2026-04-29T22:06:02Z
+Revision ID: 1351746743
+Timestamp: 2026-04-29T22:07:00Z
 Editor: PublicDomainFan08
-Comment: 
+Comment: /* Legal */
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -96,7 +96,7 @@ A manifesto purported to be the suspect's read, in part:<ref name=manifesto>{{ci
 The manifesto does not name Trump, but lists among its grievances the [[United States strikes on alleged drug traffickers during Operation Southern Spear|federal government's strikes]] on what it claimed were drug boats in the [[Pacific Ocean|Pacific]] early in 2026.<ref name=BraunGuardian/> It expressed the author's astonishment regarding the seeming lack of security at the hotel: "What the hell is the Secret Service doing?… No damn security. Not in transport. Not in the hotel. Not in the event." [[CBS News]] noted that because the Washington Hilton was a "functioning hotel with numerous public spaces during the dinner", only the areas where the dinner took place were secured by the Secret Service.<ref>{{Cite news |last1=Jacobs |first1=Jennifer |last2=Schecter |first2=Anna |last3=Sganga |first3=Nicole |date=April 26, 2026 |title=The White House Correspondents' Dinner suspect sent a "manifesto" to his family. CBS News reviewed what's in it.|url=https://www.cbsnews.com/news/white-house-correspondents-dinner-suspect-manifesto-details/ |access-date=April 26, 2026 |work=[[CBS News]] |language=en-US}}</ref><ref>{{Cite news |date=April 26, 2026 |title=Trump says shooting suspect wrote anti-Christian manifesto |url=https://www.rte.ie/news/us/2026/0426/1570231-trump-correspondents-dinner/ |access-date=April 27, 2026 |work=[[RTÉ]]}}</ref>
 
 == Legal ==
-On April 27, the [[United States Department of Justice|US Department of Justice]] held a news conference to announce that Allen was being charged with the attempted assassination of President Donald Trump, transportation of a firearm and ammunition through interstate commerce with intent to commit a felony, and discharge of a firearm during a crime of violence.<ref>{{Cite news |date=April 27, 2026 |title=Accused media gala shooter charged with attempt to assassinate Trump |url=https://www.euronews.com/2026/04/27/man-charged-with-attempted-assassination-of-trump-in-white-house-correspondents-dinner-sho |access-date=April 27, 2026 |work=[[Euronews]] |language=en |last=Blackburn |first=Gavin}}</ref><ref name=NBCNews4.27.26/><ref name=":6" /> He faces life in prison if convicted.<ref name="Calculated to cause death">{{cite news |title=DOJ says Cole Tomas Allen must stay jailed: 'Calculated to cause death' |url=https://www.usatoday.com/story/news/politics/2026/04/29/cole-tomas-allen-trump-press-dinner-detention/89855309007/ |editor-last=Bagchi |editor-first=Aysha |work=[[USA Today]] |date=April 29, 2026 |access-date=April 29, 2026}}</ref>
+On April 27, the [[United States Department of Justice|US Department of Justice]] held a news conference to announce that Allen was being charged with the attempted assassination of President Donald Trump, transportation of a firearm and ammunition through interstate commerce with intent to commit a felony, and discharge of a firearm during a crime of violence.<ref>{{Cite news |date=April 27, 2026 |title=Accused media gala shooter charged with attempt to assassinate Trump |url=https://www.euronews.com/2026/04/27/man-charged-with-attempted-assassination-of-trump-in-white-house-correspondents-dinner-sho |access-date=April 27, 2026 |work=[[Euronews]] |language=en |last=Blackburn |first=Gavin}}</ref><ref name=NBCNews4.27.26/><ref name=":6" /> He faces life in prison if convicted.<ref name="Calculated to cause death"/>
 
 
 Allen briefly appeared in federal court on April 27, for a initial hearing flanked by US Marshals and did not entered a plea as of April 28.<ref name=":8" /> In a court filing April 29, the Department of Justice provided new information and photos in connection to the case, including a list of his possessions at the time of his arrest and items recovered at his parents home in Los Angeles.<ref name=":9" />
