@@ -1,9 +1,9 @@
-=== Wikipedia Revision #992 ===
+=== Wikipedia Revision #993 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1351932400
-Timestamp: 2026-05-01T01:08:25Z
-Editor: PublicDomainFan08
-Comment: /* Shooting */
+Revision ID: 1351940491
+Timestamp: 2026-05-01T02:13:53Z
+Editor: AnomieBOT
+Comment: Fixing reference errors
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -133,7 +133,7 @@ Neighbors who spoke to the ''[[Los Angeles Times]]'' said that Allen had just mo
 Torrance mayor George K. Chen condemned the violence in Washington.<ref name="LAT" /><ref name="Pasadena" /><ref name="LAT" />
 
 ==Analysis==
-''[[El País]]''{{'}}s correspondent Iker Seisdedos characterized the shooting as "another sign of the increasingly tense atmosphere in the United States". Seisdedos placed the incident in the context of recent political violence in the United States, citing attacks or plots targeting figures including [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], and [[Charlie Kirk]].<ref name=SeisdedosPaís/> 
+''[[El País]]''{{'}}s correspondent Iker Seisdedos characterized the shooting as "another sign of the increasingly tense atmosphere in the United States". Seisdedos placed the incident in the context of recent political violence in the United States, citing attacks or plots targeting figures including [[Steve Scalise]], [[Gretchen Whitmer]], [[Brett Kavanaugh]], [[Paul Pelosi]], and [[Charlie Kirk]].<ref name="SeisdedosPaís"/> 
 
 [[Luke Broadwater]], White House correspondent for ''[[The New York Times]]'', discussed the shooting in the context of security concerns and recent threats against Trump.<ref>{{cite news |last=Broadwater |first=Luke |url=https://www.nytimes.com/2026/04/26/us/politics/trump-gunman-security-violence.html |title=Again, a Gunman Got Perilously Close to Trump |work=[[The New York Times]] |date=April 26, 2026 |access-date=April 26, 2026}}</ref> [[David Smith (journalist)|David Smith]], the Washington bureau chief for ''[[The Guardian]]'', wrote that the incident reflected the prevalence of political violence in the United States<ref>{{cite news |url=https://www.theguardian.com/us-news/2026/apr/26/white-house-correspondents-dinner-shooting-covering-trump |title=I've covered Trump for a decade. At the White House correspondents' dinner, darkness came viscerally close |work=[[The Guardian]] |last=Smith |first=David |date=April 26, 2026 |publication-place=Washington |access-date=April 26, 2026}}</ref> and noted that Trump himself had been criticized in the past for violent suggestions, such as purging the US of crime on "one really violent day".<ref>{{cite news|url=https://www.theguardian.com/us-news/2026/apr/26/white-house-correspondents-dinner-shooting-washington-dc|title=Washington in shock after White House press dinner shooting: 'an angry, polarized nation'|work=The Guardian|last=Smith|first=David|date=April 26, 2026|access-date=April 26, 2026}}</ref> After the shooting, Aaron Blake of [[CNN]] wrote about an emerging split reality in the US, explaining how the reaction to recent acts of political violence reflected increasingly warped views of the perpetrators from people from both the left and the right, as well as how both sides were overwhelmingly likely to blame the other for those acts.<ref>{{cite news |url=https://www.cnn.com/2026/04/27/politics/trump-violent-rhetoric-analysis |title=Trump's hypocritical crusade on violent rhetoric — and the country's emerging split reality |work=[[CNN]] |last=Blake |first=Aaron |date=April 27, 2026 |access-date=April 27, 2026}}</ref>
 
