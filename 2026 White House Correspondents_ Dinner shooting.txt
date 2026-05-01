@@ -1,9 +1,9 @@
-=== Wikipedia Revision #1008 ===
+=== Wikipedia Revision #1009 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1352077877
-Timestamp: 2026-05-01T21:51:54Z
-Editor: Maykiwi
-Comment: /* Misinformation and conspiracy theories */ Restored contents. Misinformation about an important event must be recorded as it is, '''misinformation''', as part of the service that Wikipedia brings to its users. Otherwise, we should delete all the articles about conspiracy theories.
+Revision ID: 1352079141
+Timestamp: 2026-05-01T22:03:46Z
+Editor: Alpacaaviator
+Comment: changed infobox image to actual incident, moved Trump meeting to Aftermath
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -14,8 +14,8 @@ Comment: /* Misinformation and conspiracy theories */ Restored contents. Misinfo
 {{Stack begin}}
 {{Infobox civilian attack
 | title = 2026 White House Correspondents' Dinner shooting
-| image = File:President Trump holds court inside the Oval Office after the WHCD shooting (HG4AWZQagAAUMrG).jpg
-| caption = President [[Donald Trump]] holding a meeting inside the [[Oval Office]] with [[Second cabinet of Donald Trump|cabinet members]], soon after the shooting
+| image = File:WHCD Screenshot.png
+| caption = CCTV image of law enforcement responding to the suspect
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
 | time = 8:36 p.m.
@@ -103,6 +103,7 @@ On April 27, the [[United States Department of Justice|US Department of Justice]
 Allen briefly appeared in federal court on April 27, for an initial hearing flanked by US Marshals and did not entered a plea as of April 28.<ref name=":8" /> In a court filing April 29, the Department of Justice provided new information and photos in connection to the case, including a list of his possessions at the time of his arrest and items recovered at his parents' home in Los Angeles.<ref name=":9" />
 
 ==Aftermath==
+[[File:President Trump holds court inside the Oval Office after the WHCD shooting (HG4AWZQagAAUMrG).jpg|thumb|President [[Donald Trump]] holding a meeting inside the [[Oval Office]] with [[Second cabinet of Donald Trump|cabinet members]], soon after the shooting]]
 [[File:President Trump Delivers Remarks, Apr. 25, 2026.webm|thumb|start=19:16|thumbtime=19:53|President Trump addresses the press two hours after the shooting.]]
 Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the ballroom from the stage, announcing that the program would continue momentarily.<ref>{{cite news |date=April 25, 2026 |title=Trump evacuated from White House Correspondents' Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |work=[[Politico]] |access-date=April 26, 2026 |last1=Svirnovskiy |first1=Gregory |last2=Pellish |first2=Aaron}}</ref> At approximately 9:20&nbsp;p.m. EDT, security personnel began clearing out the ballroom, effectively canceling the event for the evening. Jiang later announced from the stage that Trump planned to give a briefing from the White House and that the dinner would be rescheduled within 30 days.<ref name=":2" /> 
 
