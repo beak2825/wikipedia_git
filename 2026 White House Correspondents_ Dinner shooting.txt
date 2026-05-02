@@ -1,9 +1,9 @@
-=== Wikipedia Revision #1046 ===
+=== Wikipedia Revision #1047 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1352216549
-Timestamp: 2026-05-02T21:08:57Z
-Editor: BasicWriting
-Comment: Dear [[User:Mikewem|Mikewem]], please try to abstain from deleting well-sourced material that gives further context.
+Revision ID: 1352217520
+Timestamp: 2026-05-02T21:16:24Z
+Editor: Respair
+Comment: /* Aftermath */ past tense for state visit by Charles III
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -118,7 +118,7 @@ Sources told CBS News that the suspect had told law enforcement he was trying to
 
 Other media galas planned for the same night in Washington, D.C., continued unabated including events associated with [[Substack]], [[MS NOW]], and ''[[Time (magazine)|Time]]''.<ref name="HoltermannNYT">{{cite news |first=Callie |last=Holtermann |title=D.C. media parties go on, despite news of gunfire |url=https://www.nytimes.com/live/2026/04/25/us/trump-correspondents-dinner-shooting/dc-media-parties-go-on-despite-news-of-gunfire |date=April 26, 2026 |work=[[The New York Times]] |access-date=April 26, 2026}}</ref> Oz Pearlman, who had been entertaining Trump at the Correspondents' Dinner in the moments before the shooting, arrived at the MS NOW event feeling "shook up" but glad that the parties were going on.<ref name=HoltermannNYT />
 
-[[Charles III|King Charles III]] and [[Queen Camilla]] are on a [[State visit by Charles III to the United States|state visit to the United States]] from April 27 and 30, meeting both Donald Trump and the First Lady. After the shooting, [[Buckingham Palace]] announced that the state visit will go ahead as planned, but that the shooting incident has resulted in increased security, though specifics have not been announced.<ref>{{Cite news |date=April 26, 2026 |title=King's US visit will go ahead as planned, Buckingham Palace says |url=https://www.bbc.co.uk/news/articles/cz0e0rn179eo |access-date=April 26, 2026 |work=[[BBC News]] |language=en-GB}}</ref><ref>{{Cite news |last=Ship |first=Chris |date=April 26, 2026 |title=Review of security underway ahead of King's already high-stakes visit to USA |url=https://www.itv.com/news/2026-04-26/review-of-security-underway-ahead-of-the-kings-high-stakes-visit-to-us |access-date=April 26, 2026 |work=[[ITV News]]}}</ref> King Charles III referenced the attack during his address to Congress, stating that "such acts of violence will never succeed."<ref>{{Cite web |last=Coughlan |first=Sean |date=2026-04-28 |title=King gets ovation for Congress speech warning of volatile world |url=https://www.bbc.com/news/articles/c87qglyjr44o |access-date=2026-04-29 |website=BBC News |language=en-GB}}</ref>
+[[Charles III|King Charles III]] and [[Queen Camilla]] made a [[State visit by Charles III to the United States|state visit to the United States]] from April 27 and 30, meeting both Donald Trump and the First Lady. After the shooting, [[Buckingham Palace]] announced that the state visit would go ahead as planned, but that the shooting incident resulted in increased security, though specifics have not been announced.<ref>{{Cite news |date=April 26, 2026 |title=King's US visit will go ahead as planned, Buckingham Palace says |url=https://www.bbc.co.uk/news/articles/cz0e0rn179eo |access-date=April 26, 2026 |work=[[BBC News]] |language=en-GB}}</ref><ref>{{Cite news |last=Ship |first=Chris |date=April 26, 2026 |title=Review of security underway ahead of King's already high-stakes visit to USA |url=https://www.itv.com/news/2026-04-26/review-of-security-underway-ahead-of-the-kings-high-stakes-visit-to-us |access-date=April 26, 2026 |work=[[ITV News]]}}</ref> King Charles III referenced the attack during his address to Congress, stating that "such acts of violence will never succeed."<ref>{{Cite web |last=Coughlan |first=Sean |date=2026-04-28 |title=King gets ovation for Congress speech warning of volatile world |url=https://www.bbc.com/news/articles/c87qglyjr44o |access-date=2026-04-29 |website=BBC News |language=en-GB}}</ref>
 
 == Responses ==
 === Federal ===
