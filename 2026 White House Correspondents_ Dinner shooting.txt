@@ -1,9 +1,9 @@
-=== Wikipedia Revision #1025 ===
+=== Wikipedia Revision #1026 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1352125627
-Timestamp: 2026-05-02T05:38:14Z
+Revision ID: 1352125719
+Timestamp: 2026-05-02T05:39:13Z
 Editor: PublicDomainFan08
-Comment: /* Accused */ since we already have a picture of Allen above
+Comment: /* Accused */
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -97,7 +97,7 @@ Allen's brother notified the New London Police Department about the alleged mani
 | image1 = United States v. Allen - Govt. Ex. 03 (No. 2).png
 | image2 = United States v. Allen - Govt. Ex. 06 (No. 2).png
 | image3 = Weapons used by Cole Allen in White House Correspondents’ Dinner shooting.png
-| footer = The [[12-gauge]] Maverick [[shotgun]], Armscor Precision .38 [[semi-automatic pistol]], and the multiple [[knives]] Allen allegedly had on him during the shooting 
+| footer = The [[12-gauge]] Maverick [[shotgun]], Armscor Precision .38 [[semi-automatic pistol]], and the multiple [[knives]] Allen allegedly had on him for the shooting 
 }}
 After the incident, FBI agents and the [[Torrance Police Department]] swarmed through Allen's house, using tactical gear and armored vehicles.<ref name="ABC7LA">{{cite web |title=What we know about the SoCal man ID'd as suspect in White House Correspondents' Dinner shooting |url=https://abc7.com/post/white-house-correspondents-dinner-shooting-updates-everything-know-suspect-identified-cole-allen-torrance-california/18970773/ |publisher=[[KABC-TV]] |date=April 26, 2026 |access-date=April 26, 2026 |archive-date=April 26, 2026 |archive-url=https://web.archive.org/web/20260426211540/https://abc7.com/post/white-house-correspondents-dinner-shooting-updates-everything-know-suspect-identified-cole-allen-torrance-california/18970773/ |url-status=live }}</ref> Acting US attorney general [[Todd Blanche]] said that Allen boarded [[Amtrak]] on April 21 and took two of their routes, the [[Southwest Chief]] from [[Los Angeles]] to [[Chicago]] and the [[Floridian (train)|Floridian]] from Chicago to Washington, before checking in as a guest at the hotel on April 24.<ref name="KTLA">{{cite web |title=Neighbor of suspected White House Correspondents' Dinner shooter says his parents are 'very solid' |url=https://ktla.com/news/local-news/neighbor-of-suspected-white-house-correspondents-dinner-shooter-says-his-parents-are-very-solid/ |publisher=[[KTLA]] |date=April 26, 2026 |access-date=April 26, 2026}}</ref>
 
