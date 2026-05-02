@@ -1,9 +1,9 @@
-=== Wikipedia Revision #1038 ===
+=== Wikipedia Revision #1039 ===
 Title: 2026 White House Correspondents' Dinner shooting
-Revision ID: 1352201157
-Timestamp: 2026-05-02T19:09:40Z
-Editor: PublicDomainFan08
-Comment: 
+Revision ID: 1352205514
+Timestamp: 2026-05-02T19:41:23Z
+Editor: Alpacaaviator
+Comment: Infobox image changed to incident, Trump meeting moved to aftermath: see [[Talk:2026_White_House_Correspondents'_Dinner_shooting#Infobox_image|Talk Page]]
 ======================================================================
 
 {{Short description|2026 shooting in Washington, D.C.}}
@@ -14,8 +14,8 @@ Comment:
 {{Stack begin}}
 {{Infobox civilian attack
 | title = 2026 White House Correspondents' Dinner shooting
-| image = President Trump holds court inside the Oval Office after the WHCD shooting (HG4AWZQagAAUMrG).jpg<!-- DO NOT CHANGE WITHOUT CONSENTIOUS -->
-| caption = President [[Donald Trump]] holding a meeting inside the [[Oval Office]] with [[Second cabinet of Donald Trump|cabinet members]], soon after the shooting
+| image = WHCD Screenshot.png 
+| caption = Law enforcement respond to an armed suspect
 | partof = [[Security incidents involving Donald Trump]]
 | date = {{start date|2026|4|25}}
 | time = 8:36 p.m.
@@ -111,6 +111,7 @@ On April 27, the [[United States Department of Justice|US Department of Justice]
 Allen briefly appeared in federal court on April 27, for an initial hearing flanked by US Marshals and did not entered a plea as of April 28.<ref name=":8" /> In a court filing April 29, the Department of Justice provided new information and photos in connection to the case, including a list of his possessions at the time of his arrest and items recovered at his parents' home in Los Angeles.<ref name=":9" />
 
 ==Aftermath==
+[[File:President Trump holds court inside the Oval Office after the WHCD shooting (HG4AWZQagAAUMrG).jpg|thumb|President [[Donald Trump]] holding a meeting inside the [[Oval Office]] with [[Second cabinet of Donald Trump|cabinet members]], soon after the shooting]]
 [[File:President Trump Delivers Remarks, Apr. 25, 2026.webm|thumb|start=19:16|thumbtime=19:53|President Trump addresses the press two hours after the shooting.]]
 Shortly after 9:00&nbsp;p.m. EDT, WHCA president [[Weijia Jiang]] addressed the ballroom from the stage, announcing that the program would continue momentarily.<ref>{{cite news |date=April 25, 2026 |title=Trump evacuated from White House Correspondents' Association Dinner |url=https://www.politico.com/news/2026/04/25/trump-evacuated-from-white-house-correspondents-association-dinner-00892113 |work=[[Politico]] |access-date=April 26, 2026 |last1=Svirnovskiy |first1=Gregory |last2=Pellish |first2=Aaron}}</ref> At approximately 9:20&nbsp;p.m. EDT, security personnel began clearing out the ballroom, effectively canceling the event for the evening. Jiang later announced from the stage that Trump planned to give a briefing from the White House and that the dinner would be rescheduled within 30 days.<ref name=":2" /> 
 
